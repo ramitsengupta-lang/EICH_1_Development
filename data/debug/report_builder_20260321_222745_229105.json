@@ -1,0 +1,185 @@
+{
+  "header": {
+    "institution_name": "St. Xavier's College, Kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "country": "India",
+    "report_date": "21-Mar-2026 22:27"
+  },
+  "governing_body": {
+    "entity_name": "Calcutta Province of the Society of Jesus",
+    "entity_type": "Religious Order",
+    "year_established": 1927,
+    "registered_address": "Provincial's Office, St. Xavier's College, 30, Park Street, Kolkata - 700016",
+    "institutions_operated": [
+      "St. Xavier's Collegiate School, Kolkata",
+      "St. Xavier's University, Kolkata",
+      "St. Lawrence High School, Kolkata",
+      "Goethals Memorial School, Kurseong",
+      "St. Xavier's School, Burdwan"
+    ],
+    "key_trustees": [
+      {
+        "name": "Provincial Superior",
+        "role": "Governing Authority"
+      },
+      {
+        "name": "Vice Superior (Education)",
+        "role": "Educational Oversight"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 76.26,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 63.16,
+    "gatekeeper_status": "AA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.0,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 63.16,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. John Felix Raj, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Administrator",
+      "experience": "30+ years",
+      "email": "principal@sxccal.edu"
+    },
+    {
+      "name": "Rev. Dr. Dominic Savio, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Administrator",
+      "experience": "25+ years",
+      "email": "rector@sxccal.edu"
+    },
+    {
+      "name": "Rev. Dr. Joseph Kulandai, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Administrator",
+      "experience": "20+ years",
+      "email": "secretary@sxccal.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Goethals Memorial School, Kurseong",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Jesuit Fathers of the Calcutta Province of the Society of Jesus",
+        "kmp_matches": [],
+        "source": "St. Xavier's College, Kolkata and Goethals Memorial School, Kurseong official websites, Jesuit Calcutta Province website"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "St. Xavier's College, Kolkata",
+      "relationship": "affiliated to",
+      "target": "University of Calcutta"
+    },
+    {
+      "source": "St. Xavier's College, Kolkata",
+      "relationship": "founded by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "St. Xavier's College, Kolkata",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "St. Xavier's College, Kolkata",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "St. Xavier's College, Kolkata",
+      "relationship": "ranked by",
+      "target": "NIRF"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "St. Xavier's College, Kolkata",
+    "website": "https://www.sxccal.edu/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++ (4th Cycle)",
+    "affiliating_university": "University of Calcutta",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Bachelor of Commerce (B.Com)",
+      "Bachelor of Arts (B.A.)",
+      "Bachelor of Science (B.Sc.)",
+      "Bachelor of Business Administration (BBA)",
+      "Master of Commerce (M.Com)"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 38.6,
+    "median_salary_lpa": 4.19,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Deloitte",
+      "PwC",
+      "EY",
+      "KPMG",
+      "ICICI Bank"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 38.6% placed students at median 419231.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Deloitte, PwC, EY",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Innsbruck",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "Loyola University Chicago",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of London",
+      "type": "University Consortium",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    }
+  ],
+  "quality_warnings": []
+}

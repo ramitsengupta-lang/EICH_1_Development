@@ -1,0 +1,16 @@
+{
+  "official_name": "Mount Carmel College (Autonomous)",
+  "website": "https://mccblr.edu.in/",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "affiliating_university": "Bangalore University",
+  "year_of_establishment": 1948,
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://mccblr.edu.in/",
+    "https://en.wikipedia.org/wiki/Mount_Carmel_College,_Bangalore"
+  ],
+  "disambiguation_candidates": []
+}

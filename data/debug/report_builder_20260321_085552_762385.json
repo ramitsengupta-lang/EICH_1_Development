@@ -1,0 +1,125 @@
+{
+  "header": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 08:55"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus",
+    "entity_type": "Religious Order",
+    "year_established": null,
+    "registered_address": null,
+    "institutions_operated": [],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 71.15,
+    "financial_strength_score": 36.0,
+    "outcome_strength_score": 100.0,
+    "gatekeeper_status": "A",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.1,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.05
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 36.0,
+    "outcome_strength_score": 100.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. B. J. Pulickal, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Key Managerial Personnel"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Key Managerial Personnel"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Key Managerial Personnel"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder / Governing Body"
+    },
+    {
+      "name": "Loyola Alumni Association (LAA)",
+      "type": "Alumni Association",
+      "relationship": "Alumni Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "historically affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "has MoU with",
+      "target": "University of Madras"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College, Chennai",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": null,
+    "median_salary_lpa": 4.22,
+    "higher_studies_percent": 0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "institution_network": {}
+}

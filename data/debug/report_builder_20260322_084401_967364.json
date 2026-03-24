@@ -1,0 +1,210 @@
+{
+  "header": {
+    "institution_name": "St. Francis College for Women",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "report_date": "22-Mar-2026 08:44"
+  },
+  "governing_body": {
+    "entity_name": "Sisters of Charity of Saints Bartolomea Capitanio and Vincenza Gerosa",
+    "entity_type": "Religious Congregation",
+    "year_established": 1832,
+    "registered_address": "Via Santa Maria Mediatrice, 25, 00165 Roma RM, Italy",
+    "institutions_operated": [
+      "St. Francis College for Women, Hyderabad",
+      "St. Francis Degree College for Women, Secunderabad",
+      "St. Francis Hospital, Secunderabad",
+      "St. Francis School, Secunderabad",
+      "St. Francis Junior College, Secunderabad"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 47.96,
+    "financial_strength_score": 75,
+    "outcome_strength_score": 0.52,
+    "gatekeeper_status": "BB",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.03,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 75,
+    "outcome_strength_score": 0.52,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Sr. Sandra Horta",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": "principal@sfc.ac.in"
+    },
+    {
+      "name": "Dr. Sr. B. Christina",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent",
+      "experience": null,
+      "email": "secretary@sfc.ac.in"
+    },
+    {
+      "name": "Sr. Dr. B. Christina",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": "secretary@sfc.ac.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "St. Francis De Sales School",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Sisters of Charity of Sts. Bartolomea Capitanio and Vincenza Gerosa (SCCG)",
+        "kmp_matches": [],
+        "source": "sfdsshyd.org (About Us section)"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Francis Junior College for Girls",
+      "type": "Junior College",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Sisters of Charity of Sts. Bartolomea Capitanio and Vincenza Gerosa (SCCG)",
+        "kmp_matches": [],
+        "source": "SCCG Hyderabad Province official listings"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Francis School, Begumpet",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Sisters of Charity of Sts. Bartolomea Capitanio and Vincenza Gerosa (SCCG)",
+        "kmp_matches": [],
+        "source": "sfsbegumpet.org (About Us section)"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "St. Francis College for Women",
+      "relationship": "established by",
+      "target": "Sisters of Charity of Saints Bartolomea Capitanio and Vincenza Gerosa"
+    },
+    {
+      "source": "St. Francis College for Women",
+      "relationship": "affiliated to",
+      "target": "Osmania University"
+    },
+    {
+      "source": "St. Francis College for Women",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "St. Francis College for Women",
+      "relationship": "conferred autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "St. Francis College for Women",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "St. Francis College for Women",
+    "website": "https://sfc.ac.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A+",
+    "affiliating_university": "Osmania University",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.A.",
+      "B.Com.",
+      "B.Sc.",
+      "M.A.",
+      "M.Sc."
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 0.65,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "Cognizant",
+      "Wipro",
+      "TCS"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Deloitte, EY, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Osmania University",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University Grants Commission (UGC)",
+      "type": "Regulatory Body",
+      "relationship": "Autonomous Status Conferrer, Recognition"
+    },
+    {
+      "name": "Association of Indian Universities (AIU)",
+      "type": "Professional/Academic Association",
+      "relationship": "Membership"
+    },
+    {
+      "name": "Association of Commonwealth Universities (ACU)",
+      "type": "International Academic Association",
+      "relationship": "Membership"
+    }
+  ],
+  "quality_warnings": [
+    "âš ï¸  Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ]
+}

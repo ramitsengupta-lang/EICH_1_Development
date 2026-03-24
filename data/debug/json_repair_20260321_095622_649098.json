@@ -1,0 +1,93 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 3200
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Rome, Italy"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 60.714,
+    "median_salary_overall": 314705.88,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. D. Selvanayagam, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent of the institution"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order / Educational Society",
+      "relationship": "Governing Body / Management"
+    },
+    {
+      "name": "National Assessment and Accreditation Council (NAAC)",
+      "type": "Accreditation Body",
+      "relationship": "Accrediting Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked by",
+      "target": "NIRF"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "located in",
+      "target": "Chennai, Tamil Nadu, India"
+    }
+  ]
+}

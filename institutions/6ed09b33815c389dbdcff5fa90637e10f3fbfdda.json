@@ -1,0 +1,12 @@
+{
+  "cached_at": "2026-03-22T12:46:43.196199+00:00",
+  "result": {
+    "valid": false,
+    "reason_code": "city_mismatch",
+    "user_message": "Scan cannot be performed because the selected city does not match the verified institute location.",
+    "canonical_institute_name": "Loyola College",
+    "matched_city": "Chennai",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

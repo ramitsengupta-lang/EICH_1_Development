@@ -1,0 +1,159 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com. (General, Accounting & Finance, Computer Applications)",
+      "B.A. English",
+      "M.Sc. Chemistry",
+      "M.A. Economics",
+      "M.Com."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Rome, Italy",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "St. Joseph's College, Bangalore",
+      "St. Xavier's College, Kolkata",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola University Chicago, USA",
+      "Georgetown University, USA"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 56.68,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "Infosys",
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": "25+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "20+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "The Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding and managing body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "Affiliating University",
+      "relationship": "Autonomous college affiliated with"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Autonomous institution located within the campus, under the same management"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has academic collaboration with",
+      "target": "University of Lille, France"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has academic collaboration with",
+      "target": "University of Wuppertal, Germany"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Various IT and Consulting Firms",
+      "type": "Industry Partners",
+      "relationship": "Placement and Internship opportunities"
+    },
+    {
+      "name": "Loyola College Alumni Association",
+      "type": "Alumni Network",
+      "relationship": "Professional networking and mentorship"
+    },
+    {
+      "name": "Local and National NGOs",
+      "type": "Community/Social Partners",
+      "relationship": "Social outreach and research collaborations"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator": "Large Student Base",
+      "value": "Sanctioned intake of approximately 2280 students annually (UG & PG)",
+      "implication": "Potential for student accounts, education loans, and debit/credit card services."
+    },
+    {
+      "indicator": "High Academic Standing",
+      "value": "NAAC A++ Grade",
+      "implication": "Attracts high-caliber students and faculty, indicating financial stability and good creditworthiness for loan products."
+    },
+    {
+      "indicator": "Consistent Placement Record",
+      "value": "Overall placement rate of 56.68% with top recruiters like Infosys, TCS, Wipro",
+      "implication": "Graduates are likely to secure employment, creating opportunities for salary accounts, personal loans, and wealth management services."
+    },
+    {
+      "indicator": "Established Institutional Presence",
+      "value": "Long-standing institution with strong reputation",
+      "implication": "Reliable partner for institutional banking services, payroll solutions, and campus banking facilities."
+    }
+  ],
+  "quality_warnings": [
+    "âš ï¸  Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ]
+}

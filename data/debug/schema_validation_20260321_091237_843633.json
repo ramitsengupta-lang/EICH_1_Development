@@ -1,0 +1,94 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 12000.0
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Chennai"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 64.5,
+    "median_salary_overall": 319213.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit Community"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Overall administration and management"
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and Administrative Head"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding and Governing Body"
+    },
+    {
+      "name": "Loyola College Alumni Association",
+      "type": "Alumni Association",
+      "relationship": "Alumni Network"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is managed by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Rev. Dr. B. J. Pulley Abraham, S.J.",
+      "relationship": "is Principal of",
+      "target": "Loyola College (Autonomous)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "has department",
+      "target": "Department of Chemistry"
+    }
+  ],
+  "institution_network": {}
+}

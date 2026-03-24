@@ -1,0 +1,173 @@
+{
+  "header": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 16:08"
+  },
+  "governing_body": {
+    "entity_name": "Jesuit Province of Madurai",
+    "entity_type": "Religious Order",
+    "year_established": 1952,
+    "registered_address": "Provincial's Office, Beschi Illam, 28, Bharathiyar Street, K. Pudur, Madurai - 625 007, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur"
+    ],
+    "key_trustees": [
+      {
+        "name": "Provincial Superior",
+        "role": "Governing Authority"
+      },
+      {
+        "name": "Vice Superior (Education)",
+        "role": "Educational Oversight"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 89.29,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 78.9,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Moderate placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 78.9,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": "15+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary and Correspondent of the institution",
+      "experience": "15+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": "15+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating Body"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding Body / Management"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Constituent Institute / Co-located Institute"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated_with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "located_in",
+      "target": "Chennai"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "website": "https://www.loyolacollege.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. English Literature",
+      "M.Sc. Data Science",
+      "M.A. Social Work"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 64.84,
+    "median_salary_lpa": 3.83,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 64.84% placed students at median 383320.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [],
+  "quality_warnings": []
+}

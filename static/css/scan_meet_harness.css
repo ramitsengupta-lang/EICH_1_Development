@@ -1,0 +1,263 @@
+:root {
+    --page-bg: #ffffff;
+    --panel-border: #d8dee8;
+    --text-main: #0f172a;
+    --text-soft: #526072;
+    --button-bg: #0f172a;
+    --button-bg-disabled: #7d8794;
+    --console-bg: #05070b;
+    --console-border: #111827;
+    --console-text: #dbe4ee;
+    --console-info: #7dd3fc;
+    --console-success: #4ade80;
+    --console-warning: #facc15;
+    --console-error: #f87171;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f7f9fc 100%);
+    color: var(--text-main);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-shell {
+    width: min(1100px, calc(100vw - 32px));
+    margin: 28px auto;
+    display: grid;
+    gap: 20px;
+}
+
+.control-panel,
+.console-panel {
+    background: var(--page-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.06);
+}
+
+.panel-header,
+.utility-row,
+.console-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-soft);
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+.status-line {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-soft);
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+.status-idle {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.status-running {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-failed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0 16px;
+}
+
+.field {
+    display: grid;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.field span {
+    color: var(--text-soft);
+}
+
+.field select,
+.field input,
+.utility-actions button,
+.scan-button {
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+}
+
+.field select,
+.field input {
+    min-height: 52px;
+    padding: 12px 14px;
+    background: #fff;
+}
+
+.scan-button {
+    width: 100%;
+    min-height: 58px;
+    border: none;
+    background: var(--button-bg);
+    color: #fff;
+    font-size: 1.08rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.scan-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.scan-button:disabled {
+    background: var(--button-bg-disabled);
+    cursor: not-allowed;
+    transform: none;
+}
+
+.utility-row {
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-soft);
+    font-weight: 600;
+}
+
+.utility-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.utility-actions button {
+    min-height: 44px;
+    padding: 0 16px;
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+.report-path {
+    margin: 18px 0 0;
+    color: var(--text-soft);
+    word-break: break-all;
+}
+
+.console-panel {
+    background: var(--console-bg);
+    border-color: var(--console-border);
+    color: var(--console-text);
+}
+
+.console-header h2 {
+    color: #f8fafc;
+    font-size: 1.05rem;
+}
+
+.updater-screen {
+    margin: 16px 0 0;
+    min-height: 420px;
+    max-height: 62vh;
+    overflow: auto;
+    padding: 18px;
+    border-radius: 14px;
+    background: #020408;
+    color: var(--console-text);
+    font: 0.95rem/1.45 "Cascadia Mono", "Consolas", "Courier New", monospace;
+    white-space: pre-wrap;
+    border: 1px solid #18212f;
+}
+
+.log-line {
+    display: block;
+}
+
+.log-info {
+    color: var(--console-info);
+}
+
+.log-success {
+    color: var(--console-success);
+}
+
+.log-warning {
+    color: var(--console-warning);
+}
+
+.log-error {
+    color: var(--console-error);
+}
+
+.log-output {
+    color: var(--console-text);
+}
+
+@media (max-width: 760px) {
+    .page-shell {
+        width: min(100vw - 20px, 1100px);
+        margin: 16px auto;
+    }
+
+    .control-panel,
+    .console-panel {
+        padding: 18px;
+    }
+
+    .panel-header,
+    .utility-row,
+    .console-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .updater-screen {
+        min-height: 340px;
+        max-height: 56vh;
+    }
+}

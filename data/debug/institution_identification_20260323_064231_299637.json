@@ -1,0 +1,17 @@
+{
+  "official_name": "Lady Shri Ram College for Women",
+  "website": "https://lsr.edu.in/",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "affiliating_university": "University of Delhi",
+  "year_of_establishment": 1956,
+  "confidence_score": "high",
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://lsr.edu.in/",
+    "https://en.wikipedia.org/wiki/Lady_Shri_Ram_College_for_Women",
+    "https://www.du.ac.in/index.php?page=lady-shri-ram-college-for-women"
+  ],
+  "disambiguation_candidates": []
+}

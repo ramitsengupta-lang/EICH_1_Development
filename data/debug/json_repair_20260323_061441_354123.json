@@ -1,0 +1,113 @@
+{
+  "institution_profile": {
+    "institution_name": "Ethiraj College for Women",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://ethirajcollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1948,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Com. (General)",
+      "B.Sc. Computer Science",
+      "B.A. English",
+      "M.Sc. Mathematics",
+      "M.Com."
+    ]
+  },
+  "governing_body": {
+    "name": "Ethiraj College Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1948,
+    "registered_address": "70, Ethiraj Salai, Egmore, Chennai - 600 008, Tamil Nadu, India",
+    "institutions_operated": [
+      "Ethiraj College for Women"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 28.59,
+    "median_salary_overall": 270000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. (Mrs.) V. Amudha",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. (Mrs.) S. Kothai",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": "principal@ethirajcollege.edu.in"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "is recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "was founded by",
+      "target": "Shri. V.L. Ethiraj"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "was granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Madras School of Social Work (MSSW)",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "Madras Management Association (MMA)",
+      "type": "Professional Association",
+      "relationship": "Industry-Academia Collaboration"
+    },
+    {
+      "name": "The Institute of Cost Accountants of India (ICAI)",
+      "type": "Professional Body",
+      "relationship": "Professional Development"
+    },
+    {
+      "name": "National Stock Exchange of India Ltd. (NSE)",
+      "type": "Financial Industry",
+      "relationship": "Financial Literacy and Skill Development"
+    }
+  ]
+}

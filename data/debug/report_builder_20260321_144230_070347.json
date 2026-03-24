@@ -1,0 +1,190 @@
+{
+  "header": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 14:42"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus (Jesuits), Chennai Province",
+    "entity_type": "Religious Order (Society of Jesus)",
+    "year_established": 1540,
+    "registered_address": "St. Mary's School Campus, East Veli Street, Madurai - 625 001, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola Institute of Technology, Chennai",
+      "Loyola College of Education, Chennai"
+    ],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 74.34,
+    "financial_strength_score": 76.56,
+    "outcome_strength_score": 57.0,
+    "gatekeeper_status": "A",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 76.56,
+    "outcome_strength_score": 57.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. D. Selvanayagam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": "25+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent",
+      "experience": "25+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulickal, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder and Sponsoring Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "National Assessment and Accreditation Council (NAAC)",
+      "type": "Accreditation Body",
+      "relationship": "Accrediting Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "was founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "holds NAAC grade",
+      "target": "A++"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "achieved NIRF 2023 ranking",
+      "target": "7th among colleges"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "website": "https://www.loyolacollege.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 3380.0,
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com. General",
+      "B.A. English Literature",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": null,
+    "median_salary_lpa": null,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Accenture",
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Deloitte"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Tuition fee collection for 5 programs with intake of 3380.0 students",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for 3380.0 students in professional programs",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Accenture, TCS, Wipro",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "International Collaboration (Student/Faculty Exchange, Research)"
+    },
+    {
+      "name": "University of Antwerp",
+      "type": "University",
+      "relationship": "International Collaboration (Student/Faculty Exchange, Research)"
+    },
+    {
+      "name": "University of Wuppertal",
+      "type": "University",
+      "relationship": "International Collaboration (Student/Faculty Exchange, Research)"
+    },
+    {
+      "name": "University of Siena",
+      "type": "University",
+      "relationship": "International Collaboration (Student/Faculty Exchange, Research)"
+    }
+  ],
+  "quality_warnings": []
+}

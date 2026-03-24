@@ -1,0 +1,84 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Madurai Province of the Society of Jesus",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu, India"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 64.28,
+    "median_salary_overall": 460500.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulley, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution"
+    },
+    {
+      "name": "Rev. Dr. L. J. Berchmans, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of the institution"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order / Educational Network",
+      "relationship": "Founding/Governing Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University / Affiliating Body",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Madras Jesuit Province",
+      "type": "Religious/Educational Administrative Body",
+      "relationship": "Governing/Administrative Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "re-accredited by",
+      "target": "NAAC with 'A++' Grade"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "recognized as",
+      "target": "College with Potential for Excellence (CPE) by UGC"
+    }
+  ],
+  "institution_network": {}
+}

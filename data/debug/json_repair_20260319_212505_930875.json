@@ -1,0 +1,98 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Private",
+    "location": "India"
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of the institution's academic and administrative affairs"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and spiritual leadership within the institution"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Key administrative officer, involved in governance and policy implementation"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Bursar",
+      "relationship_to_institution": "Chief financial and administrative officer"
+    },
+    {
+      "name": "Dr. S. Vincent",
+      "designation": "Controller of Examinations",
+      "relationship_to_institution": "Head of examination administration and academic assessment processes"
+    },
+    {
+      "name": "Dr. M. A. Britto",
+      "designation": "Deputy Principal",
+      "relationship_to_institution": "Senior academic and administrative officer, assists the Principal"
+    },
+    {
+      "name": "Dr. S. Amala Jayanthi",
+      "designation": "Vice Principal (Shift I)",
+      "relationship_to_institution": "Academic and administrative officer for Shift I, assists the Principal"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder and Governing Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_granted_autonomy_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_recognized_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_granted_status_of",
+      "target": "College of Excellence"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is_founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    }
+  ]
+}

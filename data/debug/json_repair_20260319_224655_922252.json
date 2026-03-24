@@ -1,0 +1,73 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 3100
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Private",
+    "location": "India"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 72,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte",
+      "Amazon",
+      "Zoho"
+    ]
+  },
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Administrator"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "has_status",
+      "target": "Autonomous"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "managed_by",
+      "target": "Society of Jesus (Jesuits)"
+    }
+  ]
+}

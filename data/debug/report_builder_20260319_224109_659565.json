@@ -1,0 +1,156 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "19-Mar-2026 22:41"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus (Jesuits)",
+    "entity_type": "Private (Religious Minority)",
+    "year_established": null,
+    "registered_address": null,
+    "institutions_operated": [],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 82.07,
+    "financial_strength_score": 70.0,
+    "outcome_strength_score": 72.63,
+    "gatekeeper_status": "AA",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.1,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.05
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 70.0,
+    "outcome_strength_score": 72.63,
+    "financial_model_used": "direct",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. C. Joe Arun, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Overall Head"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Administrative Head"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulickal, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and Administrative Head"
+    },
+    {
+      "name": "Dr. S. Amirtharaj",
+      "designation": "Deputy Principal",
+      "relationship_to_institution": "Deputy Academic and Administrative Head"
+    },
+    {
+      "name": "Dr. A. Xavier",
+      "designation": "Vice Principal (Shift I)",
+      "relationship_to_institution": "Academic Administrator"
+    },
+    {
+      "name": "Dr. S. Vincent",
+      "designation": "Vice Principal (Shift II)",
+      "relationship_to_institution": "Academic Administrator"
+    },
+    {
+      "name": "Dr. S. John Britto",
+      "designation": "Controller of Examinations",
+      "relationship_to_institution": "Head of Examinations"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Bursar",
+      "relationship_to_institution": "Head of Finance"
+    },
+    {
+      "name": "Dr. S. Arulchelvan",
+      "designation": "Librarian",
+      "relationship_to_institution": "Head of Library Services"
+    },
+    {
+      "name": "Dr. A. Franklin",
+      "designation": "Physical Director",
+      "relationship_to_institution": "Head of Physical Education"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder & Administrator"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "conferred_status_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "ranked_by",
+      "target": "NIRF, MHRD, Government of India"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "financial_profile": {
+    "revenue": 1030000000.0,
+    "margins": 0.0,
+    "financial_model_used": "direct"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 54.39,
+    "median_salary_lpa": 4.28,
+    "higher_studies_percent": 0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte",
+      "EY",
+      "Accenture",
+      "Amazon",
+      "Zoho",
+      "ICICI Bank",
+      "HDFC Bank",
+      "L&T"
+    ]
+  },
+  "institution_network": {}
+}

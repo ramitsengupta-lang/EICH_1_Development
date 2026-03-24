@@ -1,0 +1,67 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Private (Religious)",
+    "location": "India"
+  },
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder, Owner, Governing Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted_autonomy_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted_autonomy_by",
+      "target": "University of Madras"
+    }
+  ],
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 0,
+    "median_salary_overall": 0,
+    "top_recruiters": []
+  },
+  "key_managerial_person": [],
+  "institution_network": {}
+}

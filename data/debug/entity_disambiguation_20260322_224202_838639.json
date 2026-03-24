@@ -1,0 +1,16 @@
+{
+  "official_name": "SRM Institute of Science and Technology",
+  "website": "https://www.srmist.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": null,
+  "year_of_establishment": 1985,
+  "confidence_score": 50,
+  "verification_status": "review_required",
+  "verification_sources": [
+    "https://www.srmist.edu.in/about-us/",
+    "https://en.wikipedia.org/wiki/SRM_Institute_of_Science_and_Technology"
+  ],
+  "disambiguation_candidates": []
+}

@@ -1,0 +1,104 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Calibri;}}
+\fs24
+\b Codex Prompt: EICH_Start_Testing Batch File + Launcher Backend\b0\par
+\par
+\b Project\b0 : EICH Scan and Meet - Local Testing Frontend\par
+\b Workspace root\b0 : d:\\Market Scopping and Research\\EICH 1 Development\\EICH_1_Development\\par
+\par
+\b Task\b0\par
+Create two files:\par
+1) EICH_1_Development\\EICH_Start_Testing.bat - the double-clickable launcher\par
+2) EICH_1_Development\\eich_frontend_server.py - a minimal Python backend that serves the frontend HTML page and proxies pipeline runs\par
+\par
+\b File 1: EICH_Start_Testing.bat\b0\par
+Write a Windows batch file with this exact behavior:\par
+- @echo off to suppress noise\par
+- cd /d to the correct project root: d:\\Market Scopping and Research\\EICH 1 Development\\EICH_1_Development\par
+- Activate the virtual environment if .venv\\Scripts\\activate.bat exists, else skip silently\par
+- Run python eich_frontend_server.py in background using start /B\par
+- Wait 2 seconds (timeout /t 2 /nobreak >nul) to let Flask start\par
+- Open the browser: start http://localhost:5050\par
+- End without holding any window open\par
+\par
+\b File 2: eich_frontend_server.py\b0\par
+Write a minimal Flask app (no external deps beyond Flask). If Flask is not installed, print a helpful install instruction and exit.\par
+\par
+\b Routes\b0\par
+\b GET /\b0\par
+Serve an embedded HTML page (inline string - no separate HTML file needed). The page is a black-themed Scan and Meet testing dashboard with:\par
+\par
+\b Header\b0 :\par
+EICH - Scan & Meet | Local Testing Console in white bold on black background.\par
+\par
+\b Institute Selector (fixed dropdown - no free typing)\b0 :\par
+Dropdown <select> with exactly these 20 options, grouped by city using <optgroup>:\par
+\par
+Chennai: Loyola College | Madras Christian College | Stella Maris College | Presidency College\par
+Bengaluru: St. Joseph's College | Christ University | Mount Carmel College | Jain University\par
+Hyderabad: Osmania University | St. Francis College for Women | Nizam College | Loyola Academy Degree and PG College\par
+New Delhi: Sri Venkateswara College | Lady Shri Ram College for Women | Hansraj College | Jesus and Mary College\par
+Mumbai: St. Xavier's College | HR College of Commerce and Economics\par
+Kolkata: St. Xavier's College Kolkata | Scottish Church College\par
+\par
+Note: Kolkata's St. Xavier's College must be stored as St. Xavier's College with city Kolkata, and Mumbai's as St. Xavier's College with city Mumbai - distinguish by city context, not by rename.\par
+\par
+\b City Field\b0 :\par
+Text input, auto-filled when institute is selected (via JS). Remains manually editable.\par
+\par
+\b Debug Checkbox\b0 :\par
+Labelled Debug Mode, checked by default.\par
+\par
+\b Controls Row\b0 :\par
+- Large green SCAN button (disabled while running, text changes to Running...)\par
+- Clear Screen button\par
+- Open Last Report button (disabled until a report is generated)\par
+- Rerun Last button (re-runs same institute/city)\par
+\par
+\b Updator Screen\b0 :\par
+<div> styled as a black terminal: monospace font, white text, full-width, min-height 400px, overflow-y scroll, auto-scroll to bottom on new lines. Color-code log lines by prefix:\par
+- [ERROR] or [CRITICAL] = red\par
+- [WARNING] = yellow\par
+- [SUCCESS] or check-mark or COMPLETE = green\par
+- Others = white/light grey\par
+\par
+\b JS behavior\b0 :\par
+- On SCAN click, POST to /run with {institution, city, debug}\par
+- Poll /stream/<job_id> every 500ms via fetch to get new log lines, append to terminal\par
+- When response contains {done: true, report_path: ...}, enable Open Last Report, stop polling, re-enable SCAN\par
+\par
+\b POST /run\b0\par
+Accepts JSON {institution, city, debug}.\par
+Launch subprocess:\par
+python -m src.main.eich_main --institution "<institution>" --city "<city>" [--debug if debug=true]\par
+Run it from project root. Capture stdout+stderr combined line by line. Stream output to queue keyed by job_id (uuid). Return {job_id: "<uuid>"} immediately.\par
+\par
+\b GET /stream/<job_id>\b0\par
+Return buffered lines as JSON {lines: [...], done: false/true, report_path: null/"..."}.\par
+When subprocess finishes, scan last 10 log lines for pattern like Report saved to or .html to extract report path. Set done true.\par
+\par
+\b GET /open_report\b0\par
+Accept query param path. Open HTML file with webbrowser.open(). Return {ok: true}.\par
+\par
+\b Safety\b0\par
+- Validate institution against exact 20-name whitelist before running subprocess; else HTTP 400\par
+- Validate city against expected city for institution; log warning if mismatch but allow\par
+- Use subprocess.Popen with list args (no shell=True)\par
+- Flask host must be 127.0.0.1 only\par
+\par
+\b Startup\b0\par
+Print: EICH Frontend Server running at http://localhost:5050\par
+Run Flask on port 5050, debug=False, threaded=True.\par
+\par
+\b What NOT to change\b0\par
+- src/main/eich_main.py untouched\par
+- Existing CLI behavior untouched\par
+- No new dependencies beyond Flask\par
+\par
+\b Verification Steps to Include in Comments\b0\par
+# VERIFY:\par
+# 1. Double-click EICH_Start_Testing.bat - browser opens at localhost:5050\par
+# 2. Select any institute, click SCAN - Updator Screen shows live log output\par
+# 3. On completion, Open Last Report activates and opens HTML report\par
+# 4. CLI still works: python -m src.main.eich_main --institution "Loyola College" --city "Chennai" --debug\par
+}

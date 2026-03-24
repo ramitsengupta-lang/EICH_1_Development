@@ -1,0 +1,12 @@
+{
+  "cached_at": "2026-03-22T13:09:18.404865+00:00",
+  "result": {
+    "valid": false,
+    "reason_code": "city_mismatch",
+    "user_message": "Scan cannot be performed because the selected city does not match the verified institute location.",
+    "canonical_institute_name": "Bishop Cotton's Women's Christian College",
+    "matched_city": "Bengaluru",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

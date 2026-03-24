@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EICH Extraction Schema",
+  "type": "object",
+
+  "required": [
+    "institution_profile",
+    "financial_profile",
+    "outcome_strength"
+  ],
+
+  "additionalProperties": true,
+
+  "properties": {
+
+    "institution_profile": {
+      "type": ["object", "null"],
+      "additionalProperties": true,
+
+      "required": [
+        "institution_name",
+        "city",
+        "state",
+        "country"
+      ],
+
+      "properties": {
+        "institution_name": { "type": ["string","null"] },
+        "city": { "type": ["string","null"] },
+        "state": { "type": ["string","null"] },
+        "country": { "type": ["string","null"] },
+
+        "year_of_establishment": { "type": ["number","null"] },
+        "regulatory_body": { "type": ["string","null"] },
+        "naac_grade": { "type": ["string","null"] },
+        "sanctioned_intake_total": { "type": ["number","null"] },
+
+        "website": { "type": ["string","null"] },
+        "affiliating_university": { "type": ["string","null"] }
+      }
+    },
+
+    "governing_body": {
+      "type": ["object","null"],
+      "additionalProperties": true,
+
+      "properties": {
+        "entity_name": { "type": ["string","null"] },
+        "entity_type": { "type": ["string","null"] },
+        "registration_number": { "type": ["string","null"] },
+        "pan": { "type": ["string","null"] },
+        "year_of_establishment": { "type": ["number","null"] }
+      }
+    },
+
+    "key_managerial_person": {
+      "type": "array",
+
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+
+        "properties": {
+          "name": { "type": ["string","null"] },
+          "designation": { "type": ["string","null"] },
+          "experience_years": { "type": ["number","null"] },
+          "email": { "type": ["string","null"] }
+        }
+      }
+    },
+
+    "associated_entities": {
+      "type": "array",
+
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+
+        "properties": {
+          "entity_name": { "type": ["string","null"] },
+          "entity_type": { "type": ["string","null"] },
+          "relationship_type": { "type": ["string","null"] }
+        }
+      }
+    },
+
+    "relationship_map": {
+      "type": "array",
+
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+
+        "properties": {
+          "source_entity": { "type": ["string","null"] },
+          "relationship": { "type": ["string","null"] },
+          "target_entity": { "type": ["string","null"] }
+        }
+      }
+    },
+
+    "financial_profile": {
+      "type": ["object","null"],
+      "additionalProperties": true,
+
+      "required": [
+        "estimated_annual_revenue_cr",
+        "operating_margin_percent",
+        "dscr"
+      ],
+
+      "properties": {
+        "estimated_annual_revenue_cr": { "type": ["number","null"] },
+        "operating_margin_percent": { "type": ["number","null"] },
+        "total_debt_cr": { "type": ["number","null"] },
+        "dscr": { "type": ["number","null"] }
+      }
+    },
+
+    "outcome_strength": {
+      "type": ["object","null"],
+      "additionalProperties": true,
+
+      "required": [
+        "placement_rate_percent",
+        "median_salary_lpa"
+      ],
+
+      "properties": {
+        "placement_rate_percent": { "type": ["number","null"] },
+        "median_salary_lpa": { "type": ["number","null"] },
+        "higher_studies_percent": { "type": ["number","null"] }
+      }
+    },
+
+    "institution_network": {
+      "type": "array",
+
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+
+        "properties": {
+          "partner_name": { "type": ["string","null"] },
+          "relationship_type": { "type": ["string","null"] }
+        }
+      }
+    }
+
+  }
+}

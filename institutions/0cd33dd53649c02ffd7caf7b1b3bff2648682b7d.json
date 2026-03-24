@@ -1,0 +1,12 @@
+{
+  "cached_at": "2026-03-22T13:09:24.731446+00:00",
+  "result": {
+    "valid": false,
+    "reason_code": "institute_not_found",
+    "user_message": "Scan cannot be performed because this institute could not be verified.",
+    "canonical_institute_name": null,
+    "matched_city": null,
+    "confidence": 0.0,
+    "cache_hit": false
+  }
+}

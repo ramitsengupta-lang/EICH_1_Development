@@ -1,0 +1,12 @@
+{
+  "cached_at": "2026-03-22T13:09:14.227840+00:00",
+  "result": {
+    "valid": false,
+    "reason_code": "city_mismatch",
+    "user_message": "Scan cannot be performed because the selected city does not match the verified institute location.",
+    "canonical_institute_name": "Madras Christian College",
+    "matched_city": null,
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

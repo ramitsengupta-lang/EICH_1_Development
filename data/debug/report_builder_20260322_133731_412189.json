@@ -1,0 +1,221 @@
+{
+  "header": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "22-Mar-2026 13:37"
+  },
+  "governing_body": {
+    "entity_name": "Loyola College Society",
+    "entity_type": "Religious (Jesuit) Society",
+    "year_established": 1952,
+    "registered_address": "Madurai Jesuit Provincialate, Beschi Illam, Dindigul Road, Madurai - 625 001, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola Institute of Technology and Science (LITS), Thovalai",
+      "Loyola College of Education, Chennai"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 88.96,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 78.14,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Moderate placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 78.14,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of Loyola College (Autonomous)",
+      "experience": "30+ years",
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. Jeyaraj, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of Loyola College (Autonomous)",
+      "experience": "30+ years",
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of Loyola College (Autonomous)",
+      "experience": "30+ years",
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola College of Education",
+      "type": "Educational Institution (College of Education)",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Rev. Dr. A. Thomas, S.J."
+        ],
+        "source": "Official websites of Loyola College (Autonomous) and Loyola College of Education"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Educational Institution (Business School)",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Rev. Dr. A. Thomas, S.J."
+        ],
+        "source": "Official websites of Loyola College (Autonomous) and LIBA"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Loyola-ICAM College of Engineering and Technology (LICET)",
+      "type": "Educational Institution (Engineering College)",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Rev. Dr. A. Thomas, S.J."
+        ],
+        "source": "Official websites of Loyola College (Autonomous) and LICET"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited with A++ Grade by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked 7th in All India Category (Colleges) by",
+      "target": "National Institutional Ranking Framework (NIRF)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "website": "https://www.loyolacollege.edu/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "UGC (University Grants Commission)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.A. Economics",
+      "B.Com.",
+      "M.Sc. Chemistry",
+      "B.C.A."
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 63.57,
+    "median_salary_lpa": 4.17,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "Deloitte"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 63.57% placed students at median 416603.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Lille",
+      "type": "Academic Institution",
+      "relationship": "International Academic Partnership (MoU)"
+    },
+    {
+      "name": "University of Wuppertal",
+      "type": "Academic Institution",
+      "relationship": "International Academic Partnership (MoU)"
+    },
+    {
+      "name": "University of St. Joseph",
+      "type": "Academic Institution",
+      "relationship": "International Academic Partnership (MoU)"
+    },
+    {
+      "name": "University of Mary",
+      "type": "Academic Institution",
+      "relationship": "International Academic Partnership (MoU)"
+    }
+  ],
+  "quality_warnings": []
+}

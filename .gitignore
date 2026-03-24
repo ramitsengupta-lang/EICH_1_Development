@@ -1,0 +1,10 @@
+venv/
+pycache/
+*.pyc
+*.pyo
+*.pyd
+logs/
+output/
+Gemini API Key.txt
+*.log
+Testing_Files.zip

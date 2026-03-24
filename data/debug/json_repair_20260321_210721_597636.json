@@ -1,0 +1,158 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola University Chicago",
+      "Georgetown University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90,
+    "median_salary_overall": 450000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the college",
+      "experience": "27+ years",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of the college",
+      "experience": "20+ years",
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the college",
+      "experience": "27+ years",
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Sister institution, managed by the same religious order, and shares KMP.",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits), Madurai Province",
+        "kmp_matches": [
+          {
+            "name": "Rev. Dr. D. Selvanayakam, S.J.",
+            "role": "Rector (Loyola College), Chairman (LIBA)"
+          }
+        ],
+        "source": "Loyola College website, LIBA website"
+      }
+    },
+    {
+      "name": "St. Joseph's College, Tiruchirappalli",
+      "type": "Arts and Science College",
+      "relationship": "Sister institution, managed by the same religious order.",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits), Madurai Province",
+        "kmp_matches": [],
+        "source": "St. Joseph's College, Tiruchirappalli website"
+      }
+    },
+    {
+      "name": "Loyola College of Education, Chennai",
+      "type": "Education College",
+      "relationship": "Sister institution, managed by the same religious order.",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits), Madurai Province",
+        "kmp_matches": [],
+        "source": "Loyola College of Education, Chennai website"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Chennai"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Bordeaux",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Würzburg",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Rouen Normandy",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    }
+  ]
+}

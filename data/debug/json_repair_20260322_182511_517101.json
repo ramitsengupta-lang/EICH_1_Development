@@ -1,0 +1,121 @@
+{
+  "institution_profile": {
+    "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.sathyabama.ac.in/",
+    "naac_grade": "A++",
+    "affiliating_university": null,
+    "sanctioned_intake_total": 7730,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.E. / B.Tech.",
+      "M.E. / M.Tech.",
+      "M.B.A.",
+      "B.Sc.",
+      "Ph.D."
+    ]
+  },
+  "governing_body": {
+    "name": "Board of Management",
+    "type": "Board of Management",
+    "location": "Chennai",
+    "year_established": 1987,
+    "registered_address": "Jeppiaar Nagar, Rajiv Gandhi Salai, Chennai - 600 119, Tamil Nadu, India",
+    "institutions_operated": [
+      "Sathyabama Institute of Science and Technology",
+      "Jeppiaar Engineering College",
+      "St. Joseph's College of Engineering",
+      "Panimalar Engineering College",
+      "Jeppiaar Institute of Technology"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 93.2,
+    "median_salary_overall": 400000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Capgemini",
+      "Cognizant",
+      "Infosys"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Mariazeena Johnson",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Top Leadership",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. Marie Johnson",
+      "designation": "President",
+      "relationship_to_institution": "Senior Management",
+      "experience": "10+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. T. Sasipraba",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": "10+ years",
+      "email": null
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is a Deemed to be University recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is accredited with 'A++' Grade by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "ranked 51st in University Category by",
+      "target": "National Institutional Ranking Framework (NIRF) 2023"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "has academic collaboration with",
+      "target": "University of Dayton, USA"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "ranked in 'Band Excellent' by",
+      "target": "Atal Ranking of Institutions on Innovation Achievements (ARIIA) 2021"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Davis",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Student Exchange)"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry Partner",
+      "relationship": "Industry Connect (Placements, Internships, Training)"
+    },
+    {
+      "name": "CSIR-CECRI (Central Electrochemical Research Institute)",
+      "type": "Research Institution",
+      "relationship": "Research Collaboration"
+    },
+    {
+      "name": "University of New South Wales",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Student Exchange)"
+    }
+  ]
+}

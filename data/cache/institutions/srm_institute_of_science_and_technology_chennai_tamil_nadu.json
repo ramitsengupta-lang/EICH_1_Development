@@ -1,0 +1,173 @@
+{
+    "cache_timestamp": "2026-03-23T01:07:24.579154",
+    "data": {
+        "institution_profile": {
+            "institution_name": "SRM Institute of Science and Technology",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "country": "India",
+            "website": "https://www.srmist.edu.in/",
+            "affiliating_university": null,
+            "year_of_establishment": 1985,
+            "naac_grade": "A++",
+            "sanctioned_intake_total": null,
+            "regulatory_body": "University Grants Commission (UGC)",
+            "main_programs": [
+                "Engineering & Technology",
+                "Medicine & Health Sciences",
+                "Management",
+                "Science & Humanities",
+                "Law"
+            ]
+        },
+        "governing_body": {
+            "name": "SRM Educational Trust",
+            "type": "Trust",
+            "governing_committee_name": "Board of Management",
+            "governing_committee_type": "Board",
+            "location": "Chennai, Tamil Nadu, India",
+            "year_established": 1985,
+            "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600 033, Tamil Nadu, India",
+            "institutions_operated": [
+                "SRM Institute of Science and Technology",
+                "SRM Medical College Hospital and Research Centre",
+                "SRM Dental College",
+                "SRM University, AP",
+                "Valliammai Engineering College"
+            ]
+        },
+        "financial_profile": {
+            "revenue": null,
+            "margins": null
+        },
+        "outcome_strength": {
+            "placement_rate_overall": 95,
+            "median_salary_overall": 7.5,
+            "top_recruiters": [
+                "TCS",
+                "Wipro",
+                "Cognizant",
+                "Infosys",
+                "HCL"
+            ]
+        },
+        "key_managerial_person": [
+            {
+                "name": "Dr. T. R. Paarivendhar",
+                "designation": "Founder Chancellor",
+                "relationship_to_institution": "Founder Chancellor",
+                "experience": null,
+                "email": null
+            },
+            {
+                "name": "Dr. C. Muthamizhchelvan",
+                "designation": "Vice-Chancellor",
+                "relationship_to_institution": "Vice-Chancellor",
+                "experience": "30+ years",
+                "email": "vc@srmist.edu.in"
+            },
+            {
+                "name": "Dr. S. Ponnusamy",
+                "designation": "Registrar",
+                "relationship_to_institution": "Registrar",
+                "experience": "30+ years",
+                "email": "registrar@srmist.edu.in"
+            }
+        ],
+        "associated_entities": [
+            {
+                "name": "SRM University, Delhi-NCR, Sonepat",
+                "type": "University",
+                "relationship": "Sister institution",
+                "evidence": {
+                    "governing_body_match": null,
+                    "kmp_matches": [
+                        {
+                            "name": "Dr. T. R. Paarivendhar",
+                            "role": "Chancellor"
+                        }
+                    ],
+                    "source": "SRM Institute of Science and Technology and SRM University, Sonepat official websites"
+                }
+            },
+            {
+                "name": "SRM University, Andhra Pradesh",
+                "type": "University",
+                "relationship": "Sister institution",
+                "evidence": {
+                    "governing_body_match": null,
+                    "kmp_matches": [
+                        {
+                            "name": "Dr. T. R. Paarivendhar",
+                            "role": "Chancellor"
+                        }
+                    ],
+                    "source": "SRM Institute of Science and Technology and SRM University, Andhra Pradesh official websites"
+                }
+            },
+            {
+                "name": "SRM Medical College Hospital and Research Centre",
+                "type": "Medical College and Hospital",
+                "relationship": "Constituent unit",
+                "evidence": {
+                    "governing_body_match": "SRM Institute of Science and Technology",
+                    "kmp_matches": [
+                        {
+                            "name": "Dr. T. R. Paarivendhar",
+                            "role": "Chancellor"
+                        },
+                        {
+                            "name": "Dr. P. Sathyanarayanan",
+                            "role": "President"
+                        }
+                    ],
+                    "source": "SRM Institute of Science and Technology official website"
+                }
+            }
+        ],
+        "relationship_map": [
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "is located in",
+                "target": "Chennai, Tamil Nadu, India"
+            },
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "was established in",
+                "target": "1985"
+            },
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "is recognized by",
+                "target": "University Grants Commission (UGC)"
+            },
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "offers programs in",
+                "target": "Engineering"
+            },
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "offers programs in",
+                "target": "Medicine"
+            }
+        ],
+        "institution_network": [
+            {
+                "name": "University of California, Berkeley",
+                "type": "Academic Institution",
+                "relationship": "Study Abroad Program, Research Collaboration"
+            },
+            {
+                "name": "Massachusetts Institute of Technology (MIT)",
+                "type": "Academic Institution",
+                "relationship": "Joint Research Centre, Research Collaboration"
+            },
+            {
+                "name": "University of Warwick",
+                "type": "Academic Institution",
+                "relationship": "Student Exchange, Research Collaboration"
+            }
+        ]
+    }
+}

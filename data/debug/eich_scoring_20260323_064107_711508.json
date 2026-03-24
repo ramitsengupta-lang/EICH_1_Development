@@ -1,0 +1,20 @@
+{
+  "final_score": 72.72,
+  "rating": "A",
+  "financial_strength_score": 75,
+  "outcome_strength_score": 64.0,
+  "outcome_source": "inferred",
+  "salary_estimated": 40.0,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Strong NAAC accreditation",
+    "Strong placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators"
+  ],
+  "accreditation_multiplier": 1.03,
+  "city_multiplier": 1.0,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "babc7cc8-33e4-45d5-9de0-0ff82bb0c6e9",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\mount_carmel_college_(autonomous)_bengaluru_20260323_011107_710511.json"
+}

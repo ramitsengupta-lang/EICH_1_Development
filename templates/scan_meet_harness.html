@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scan and Meet Test Harness</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/scan_meet_harness.css') }}">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="control-panel">
+            <header class="panel-header">
+                <div>
+                    <p class="eyebrow">Temporary Internal Harness</p>
+                    <h1>Scan and Meet</h1>
+                </div>
+                <p class="status-line">
+                    Run Status:
+                    <span id="runStatus" class="status-badge status-idle">Idle</span>
+                </p>
+            </header>
+
+            <div class="input-grid">
+                <label class="field">
+                    <span>Institute</span>
+                    <select id="institutionSelect">
+                        {% for institute in institutes %}
+                        <option value="{{ institute.name }}" data-city="{{ institute.city }}">
+                            {{ institute.name }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </label>
+
+                <label class="field">
+                    <span>City</span>
+                    <input id="cityInput" type="text" autocomplete="off">
+                </label>
+            </div>
+
+            <button id="scanButton" class="scan-button" type="button">Scan</button>
+
+            <div class="utility-row">
+                <label class="checkbox">
+                    <input id="debugCheckbox" type="checkbox">
+                    <span>Debug mode</span>
+                </label>
+
+                <div class="utility-actions">
+                    <button id="clearScreenButton" type="button">Clear Screen</button>
+                    <button id="openLastReportButton" type="button">Open Last Report</button>
+                    <button id="rerunLastScanButton" type="button">Rerun Last Scan</button>
+                </div>
+            </div>
+
+            <p id="reportPath" class="report-path">Last report: Not available yet</p>
+        </section>
+
+        <section class="console-panel">
+            <div class="console-header">
+                <h2>Updator Screen</h2>
+            </div>
+            <pre id="updaterScreen" class="updater-screen"></pre>
+        </section>
+    </main>
+
+    <script>
+        window.scanMeetConfig = {
+            institutes: {{ institutes | tojson }}
+        };
+    </script>
+    <script src="{{ url_for('static', filename='js/scan_meet_harness.js') }}"></script>
+</body>
+</html>

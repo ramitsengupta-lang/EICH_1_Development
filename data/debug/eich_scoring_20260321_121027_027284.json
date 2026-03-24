@@ -1,0 +1,15 @@
+{
+  "final_score": 55.16,
+  "rating": "BBB",
+  "financial_strength_score": 85,
+  "outcome_strength_score": 0.0,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0
+}

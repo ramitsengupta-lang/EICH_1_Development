@@ -1,0 +1,203 @@
+{
+  "header": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "22-Mar-2026 19:43"
+  },
+  "governing_body": {
+    "entity_name": "SRM Educational Trust",
+    "entity_type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "year_established": 1992,
+    "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600033, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Andhra Pradesh",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM Public School",
+      "Valliammai Engineering College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Trust Chairman/President",
+        "role": "Trustee"
+      },
+      {
+        "name": "Trust Board Member",
+        "role": "Board Governance"
+      }
+    ],
+    "entity_name_is_fallback": false,
+    "quality_warnings": []
+  },
+  "eich_score_summary": {
+    "eich_score": 94.84,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 91.74,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 91.74,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Highest authority/governance",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Chief academic and administrative officer",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    },
+    {
+      "name": "Dr. S. Ponnusamy",
+      "designation": "Registrar",
+      "relationship_to_institution": "Key administrative officer/Secretary of university bodies",
+      "experience": "30+ years",
+      "email": "registrar@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM University, Andhra Pradesh",
+      "type": "University",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Dr. T. R. Paarivendhar"
+        ],
+        "source": "srmist.edu.in, srmap.edu.in"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "SRM University, Delhi-NCR, Sonepat",
+      "type": "University",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Dr. T. R. Paarivendhar"
+        ],
+        "source": "srmist.edu.in, srmuniversity.ac.in"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "formerly known as",
+      "target": "SRM University"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has highest grade from NAAC",
+      "target": "A++"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "ranked 32nd in University Category by",
+      "target": "NIRF 2023"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has campus in",
+      "target": "Kattankulathur"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "website": "https://www.srmist.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": null,
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Engineering & Technology",
+      "Medicine & Health Sciences",
+      "Management",
+      "Science & Humanities",
+      "Law"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 86.23,
+    "median_salary_lpa": 4.5,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "HCL"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 86.23% placed students at median 450000.0 LPA",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for unknown students in professional programs",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Campus expansion loans for 5 operated institutions",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [],
+  "quality_warnings": []
+}

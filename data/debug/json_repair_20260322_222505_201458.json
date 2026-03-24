@@ -1,0 +1,178 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in/",
+    "affiliating_university": "Deemed University",
+    "year_of_establishment": 1985,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Engineering & Technology",
+      "Medical & Health Sciences",
+      "Management",
+      "Science & Humanities",
+      "Law"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1985,
+    "registered_address": "SRM Nagar, Kattankulathur - 603203, Chengalpattu District, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, AP - Amaravati",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, Sikkim",
+      "Valliammai Engineering College"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 95,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "Capgemini"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Governing Body",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "Pro-Chancellor (Academics)",
+      "relationship_to_institution": "Governing Body",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Academic and Administrative Head",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM Medical College Hospital and Research Centre",
+      "type": "Medical College and Hospital",
+      "relationship": "Part of the same educational and healthcare conglomerate",
+      "evidence": {
+        "governing_body_match": "SRM Group",
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Founder Chancellor (SRMIST) / Chairman (SRM Group)"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President (SRMIST) / Pro-Chancellor (SRMIST) / Key figure (SRM Group)"
+          }
+        ],
+        "source": "SRM Group official websites, public information"
+      }
+    },
+    {
+      "name": "SRM University, Delhi-NCR, Sonepat",
+      "type": "University",
+      "relationship": "Sister institution, part of the same educational group",
+      "evidence": {
+        "governing_body_match": "SRM Group",
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Founder Chancellor (SRMIST) / Chairman (SRM Group)"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President (SRMIST) / Pro-Chancellor (SRMIST) / Key figure (SRM Group)"
+          }
+        ],
+        "source": "SRM Group official websites, public information"
+      }
+    },
+    {
+      "name": "SRM Arts and Science College",
+      "type": "College",
+      "relationship": "Sister institution, part of the same educational group",
+      "evidence": {
+        "governing_body_match": "SRM Group",
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Founder Chancellor (SRMIST) / Chairman (SRM Group)"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President (SRMIST) / Pro-Chancellor (SRMIST) / Key figure (SRM Group)"
+          }
+        ],
+        "source": "SRM Group official websites, public information"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is recognized by",
+      "target": "UGC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is ranked by",
+      "target": "NIRF"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has main campus in",
+      "target": "Chennai"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "was established by",
+      "target": "SRM Group"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Study Abroad, Research)"
+    },
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Faculty Exchange)"
+    },
+    {
+      "name": "Harvard Medical School",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research)"
+    }
+  ]
+}

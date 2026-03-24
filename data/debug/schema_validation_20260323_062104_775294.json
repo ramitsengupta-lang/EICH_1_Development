@@ -1,0 +1,134 @@
+{
+  "institution_profile": {
+    "institution_name": "Ethiraj College for Women",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://ethirajcollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1948.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. Economics",
+      "B.Sc. Mathematics",
+      "B.Com.",
+      "B.A. English"
+    ]
+  },
+  "governing_body": {
+    "name": "Ethiraj College Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1948,
+    "registered_address": "Ethiraj Salai, Egmore, Chennai - 600 008",
+    "institutions_operated": [
+      "Ethiraj College for Women"
+    ],
+    "raw_name": "Ethiraj College Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 49.9,
+    "median_salary_overall": 281854.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Smt. V. Amirtham",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. S. Kothai",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "33+ years",
+      "email": "principal@ethirajcollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Ethiraj College Trust",
+      "type": "Trust",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Ethiraj College Trust",
+        "kmp_matches": [],
+        "source": "https://ethirajcollege.edu.in/about-us/management/"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "established by",
+      "target": "Shri. V. L. Ethiraj"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "recognized by",
+      "target": "UGC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "holds status",
+      "target": "Autonomous Institution"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Madras School of Social Work (MSSW)",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration, Faculty & Student Exchange, Research"
+    },
+    {
+      "name": "The Madras Chamber of Commerce and Industry (MCCI)",
+      "type": "Industry Association",
+      "relationship": "Industry-Academia Interface, Internships, Placements"
+    },
+    {
+      "name": "The Institute of Company Secretaries of India (ICSI)",
+      "type": "Professional Body",
+      "relationship": "Professional Development, Training, Career Guidance"
+    },
+    {
+      "name": "The Institute of Cost Accountants of India (ICMAI)",
+      "type": "Professional Body",
+      "relationship": "Professional Development, Training, Skill Enhancement"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

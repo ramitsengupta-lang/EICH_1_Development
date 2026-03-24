@@ -1,0 +1,11 @@
+flask
+google-genai
+jsonschema
+python-dotenv
+requests
+beautifulsoup4
+pandas
+lxml
+python-slugify
+tenacity
+jinja2

@@ -1,0 +1,156 @@
+{
+    "cache_timestamp": "2026-03-21T16:43:44.647527",
+    "data": {
+        "institution_profile": {
+            "institution_name": "CHRIST (Deemed to be University)",
+            "city": "Bengaluru",
+            "state": "Karnataka",
+            "country": "India",
+            "website": "https://www.christuniversity.in/",
+            "naac_grade": "A++",
+            "affiliating_university": null,
+            "sanctioned_intake_total": null,
+            "regulatory_body": "University Grants Commission (UGC)",
+            "main_programs": [
+                "Bachelor of Technology (B.Tech)",
+                "Master of Business Administration (MBA)",
+                "Bachelor of Commerce (B.Com)",
+                "Bachelor of Arts - Bachelor of Laws (BA.LLB)",
+                "Bachelor of Arts (BA)"
+            ]
+        },
+        "governing_body": {
+            "name": "CHRIST Educational Society",
+            "type": "Society",
+            "location": "Bengaluru, Karnataka, India",
+            "year_established": 1969,
+            "registered_address": "Hosur Road, Bengaluru, Karnataka - 560029, India",
+            "institutions_operated": [
+                "CHRIST (Deemed to be University)",
+                "Christ School (ICSE)",
+                "Christ PU College - Residential",
+                "Christ Junior College",
+                "Christ School (CBSE)"
+            ]
+        },
+        "financial_profile": {
+            "revenue": null,
+            "margins": null
+        },
+        "outcome_strength": {
+            "placement_rate_overall": 80,
+            "median_salary_overall": null,
+            "top_recruiters": [
+                "Deloitte",
+                "EY",
+                "KPMG",
+                "PwC",
+                "Amazon"
+            ]
+        },
+        "key_managerial_person": [
+            {
+                "name": "Dr. Anil Joseph Pinto",
+                "designation": "Vice Chancellor",
+                "relationship_to_institution": "Administrator",
+                "experience": "25+ years",
+                "email": "vc@christuniversity.in"
+            },
+            {
+                "name": "Dr. Xavier Alphonse SJ",
+                "designation": "Registrar",
+                "relationship_to_institution": "Administrator",
+                "experience": "30+ years",
+                "email": "registrar@christuniversity.in"
+            },
+            {
+                "name": "Dr. Fr. Viju P. Devassy",
+                "designation": "Director, Centre for Research and Innovation",
+                "relationship_to_institution": "Administrator",
+                "experience": "15+ years",
+                "email": "director.cri@christuniversity.in"
+            }
+        ],
+        "associated_entities": [
+            {
+                "name": "Christ Junior College",
+                "type": "Pre-University College",
+                "relationship": "Sister Institution",
+                "evidence": {
+                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
+                    "kmp_matches": [],
+                    "source": "https://christjuniorcollege.in/about-us/ (states administered by CMI Fathers)"
+                }
+            },
+            {
+                "name": "Christ School",
+                "type": "School",
+                "relationship": "Sister Institution",
+                "evidence": {
+                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
+                    "kmp_matches": [],
+                    "source": "https://christschool.in/about-us/ (states administered by CMI Fathers)"
+                }
+            },
+            {
+                "name": "Christ Academy",
+                "type": "Group of Educational Institutions",
+                "relationship": "Sister Institution",
+                "evidence": {
+                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
+                    "kmp_matches": [],
+                    "source": "https://christacademy.in/about-us/ (states administered by CMI Fathers)"
+                }
+            }
+        ],
+        "relationship_map": [
+            {
+                "source": "CHRIST (Deemed to be University)",
+                "relationship": "has campus",
+                "target": "Bengaluru Main Campus"
+            },
+            {
+                "source": "CHRIST (Deemed to be University)",
+                "relationship": "has campus",
+                "target": "Bannerghatta Road Campus"
+            },
+            {
+                "source": "CHRIST (Deemed to be University)",
+                "relationship": "has campus",
+                "target": "Kengeri Campus"
+            },
+            {
+                "source": "CHRIST (Deemed to be University)",
+                "relationship": "is accredited by",
+                "target": "NAAC"
+            },
+            {
+                "source": "CHRIST (Deemed to be University)",
+                "relationship": "is recognized by",
+                "target": "UGC (University Grants Commission)"
+            }
+        ],
+        "institution_network": [
+            {
+                "name": "Western Michigan University",
+                "type": "Academic Institution",
+                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+            },
+            {
+                "name": "University of Applied Sciences, W\u00fcrzburg-Schweinfurt (FHWS)",
+                "type": "Academic Institution",
+                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+            },
+            {
+                "name": "University of Massachusetts Lowell",
+                "type": "Academic Institution",
+                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+            },
+            {
+                "name": "Katholieke Universiteit Leuven",
+                "type": "Academic Institution",
+                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+            }
+        ]
+    }
+}

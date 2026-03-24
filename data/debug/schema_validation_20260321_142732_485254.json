@@ -1,0 +1,121 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Bachelor of Commerce (B.Com.)",
+      "Bachelor of Science (B.Sc.)",
+      "Bachelor of Arts (B.A.)",
+      "Master of Business Administration (M.B.A.)",
+      "Master of Computer Applications (M.C.A.)"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Madurai, India",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito, 4, 00193 Roma RM, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "Georgetown University",
+      "St. Xavier's College, Kolkata",
+      "Pontifical Gregorian University",
+      "Ateneo de Manila University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 66.67,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of academic administration",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Administrative and communication head",
+      "experience": "24+ years",
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Spiritual and overall institutional head",
+      "experience": "30+ years",
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Administering Body"
+    },
+    {
+      "name": "National Assessment and Accreditation Council (NAAC)",
+      "type": "Accreditation Body",
+      "relationship": "Accrediting Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "conferred autonomous status by",
+      "target": "University of Madras and University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked by",
+      "target": "National Institutional Ranking Framework (NIRF)"
+    }
+  ],
+  "institution_network": [],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": [
+    "âš ï¸  Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": null,
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Engineering & Technology",
+      "Medicine & Health Sciences",
+      "Management",
+      "Science & Humanities",
+      "Law"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1992,
+    "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600033, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Andhra Pradesh",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM Public School",
+      "Valliammai Engineering College"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 86.23,
+    "median_salary_overall": 450000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Highest authority/governance",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Chief academic and administrative officer",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    },
+    {
+      "name": "Dr. S. Ponnusamy",
+      "designation": "Registrar",
+      "relationship_to_institution": "Key administrative officer/Secretary of university bodies",
+      "experience": "30+ years",
+      "email": "registrar@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM University, Andhra Pradesh",
+      "type": "University",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Founder Chancellor"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President"
+          },
+          {
+            "name": "Dr. R. Balasubramanian",
+            "role": "Pro-Chancellor"
+          }
+        ],
+        "source": "srmist.edu.in, srmap.edu.in"
+      }
+    },
+    {
+      "name": "SRM University, Delhi-NCR, Sonepat",
+      "type": "University",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Chancellor"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President"
+          }
+        ],
+        "source": "srmist.edu.in, srmuniversity.ac.in"
+      }
+    },
+    {
+      "name": "Valliammai Engineering College",
+      "type": "Engineering College",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          {
+            "name": "Dr. T. R. Paarivendhar",
+            "role": "Chairman"
+          },
+          {
+            "name": "Dr. P. Sathyanarayanan",
+            "role": "President"
+          }
+        ],
+        "source": "srmist.edu.in, valliammai.co.in"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "formerly known as",
+      "target": "SRM University"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has highest grade from NAAC",
+      "target": "A++"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "ranked 32nd in University Category by",
+      "target": "NIRF 2023"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has campus in",
+      "target": "Kattankulathur"
+    }
+  ],
+  "institution_network": []
+}

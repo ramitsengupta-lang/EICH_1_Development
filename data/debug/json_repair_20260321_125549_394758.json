@@ -1,0 +1,102 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)"
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Loyola College, Nungambakkam, Chennai - 600 034",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola Institute of Business Administration (LIBA), Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 56.64,
+    "median_salary_overall": 374622,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of the institution"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Administrative head"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Spiritual and overall institutional head"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "NAAC (National Assessment and Accreditation Council)",
+      "type": "Accreditation Body",
+      "relationship": "Accreditation"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Management/Sponsorship"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is managed by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "has a department called",
+      "target": "Department of Computer Science"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is recognized by",
+      "target": "UGC"
+    }
+  ]
+}

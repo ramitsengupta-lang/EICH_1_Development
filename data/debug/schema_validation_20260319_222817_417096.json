@@ -1,0 +1,114 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious (Catholic Minority Institution)",
+    "location": "India"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 70.0,
+    "median_salary_overall": 418000.0,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Deloitte",
+      "EY",
+      "Amazon",
+      "Zoho",
+      "ICICI Bank",
+      "HDFC Bank"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Overall Head of the Institution (Jesuit Community)"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulley, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and Administrative Head"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Administrative Officer"
+    },
+    {
+      "name": "Rev. Dr. A. Irudayaraj, S.J.",
+      "designation": "Bursar",
+      "relationship_to_institution": "Chief Financial Officer"
+    },
+    {
+      "name": "Dr. M. A. Britto",
+      "designation": "Controller of Examinations",
+      "relationship_to_institution": "Head of Examinations"
+    },
+    {
+      "name": "Dr. S. Vincent",
+      "designation": "Deputy Principal",
+      "relationship_to_institution": "Senior Administrative Officer"
+    },
+    {
+      "name": "Dr. S. Amala",
+      "designation": "Vice Principal (Shift I)",
+      "relationship_to_institution": "Administrative Officer (Shift I)"
+    },
+    {
+      "name": "Dr. A. Lourdunathan",
+      "designation": "Vice Principal (Shift II)",
+      "relationship_to_institution": "Administrative Officer (Shift II)"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder, Owner, Managing Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "re_accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    }
+  ],
+  "institution_network": {}
+}

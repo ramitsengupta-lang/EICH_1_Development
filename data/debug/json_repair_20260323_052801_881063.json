@@ -1,0 +1,111 @@
+{
+  "institution_profile": {
+    "institution_name": "Ethiraj College for Women",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://ethirajcollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1948,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Com. (General)",
+      "B.Sc. Computer Science",
+      "B.A. English",
+      "M.Sc. Mathematics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Ethiraj College Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1948,
+    "registered_address": "70, Ethiraj Salai, Egmore, Chennai - 600 008, Tamil Nadu, India",
+    "institutions_operated": null
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 5.52,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. S. Kothai",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@ethirajcollege.edu.in"
+    },
+    {
+      "name": "Mrs. V.N. Devanandan",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "30+ years",
+      "email": "secretary@ethirajcollege.edu.in"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "granted autonomous status by",
+      "target": "UGC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "managed by",
+      "target": "Ethiraj College Trust"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "established in",
+      "target": "1948"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Madras School of Social Work (MSSW)",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "M.O.P. Vaishnav College for Women",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "The New Indian Express",
+      "type": "Media Industry",
+      "relationship": "Industry Collaboration (MoU)"
+    },
+    {
+      "name": "The Hindu Group",
+      "type": "Media Industry",
+      "relationship": "Industry Collaboration (MoU)"
+    }
+  ]
+}

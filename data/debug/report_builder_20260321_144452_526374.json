@@ -1,0 +1,186 @@
+{
+  "header": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 14:44"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus, Madurai Province",
+    "entity_type": "Religious Order",
+    "year_established": 1540,
+    "registered_address": "Madurai Jesuit Province, Beschi College, Dindigul Road, K. Pudur, Madurai - 625007, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola Institute of Technology, Chennai"
+    ],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 89.9,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 80.31,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Moderate placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 80.31,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. B. J. Pulickal, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of the Institution",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Administrative Head and Liaison",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Spiritual and Overall Institutional Head",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Administers the college"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "hosts",
+      "target": "Loyola Institute of Business Administration (LIBA)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "website": "https://www.loyolacollege.edu/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 67.18,
+    "median_salary_lpa": 4.16,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 67.18% placed students at median 416048.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Campus expansion loans for 5 operated institutions",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Mainz",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration"
+    },
+    {
+      "name": "University of Paris",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration"
+    },
+    {
+      "name": "University of Lyon",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration"
+    }
+  ],
+  "quality_warnings": []
+}

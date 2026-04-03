@@ -1,0 +1,162 @@
+{
+  "header": {
+    "institution_name": "Lady Shri Ram College for Women",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "report_date": "21-Mar-2026 22:40"
+  },
+  "governing_body": {
+    "entity_name": "Governing Body of Lady Shri Ram College for Women",
+    "entity_type": "College Governing Body",
+    "year_established": 1956,
+    "registered_address": "Lady Shri Ram College for Women, Lajpat Nagar - IV, New Delhi - 110024, India",
+    "institutions_operated": [
+      "No data"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 60.67,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 16.96,
+    "gatekeeper_status": "BBB",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 16.96,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Mr. S. K. Sharma",
+      "designation": "Chairperson",
+      "relationship_to_institution": "Chairperson of the Governing Body",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. Suman Sharma",
+      "designation": "Principal & Member Secretary",
+      "relationship_to_institution": "Principal of the college and Member Secretary of the Governing Body",
+      "experience": "25+ years",
+      "email": "principal@lsr.edu.in"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "affiliated to",
+      "target": "University of Delhi"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "established by",
+      "target": "Sir Shri Ram"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "offers courses in",
+      "target": "Humanities"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "has department",
+      "target": "Department of Commerce"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "has",
+      "target": "LSR Alumni Association"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Lady Shri Ram College for Women",
+    "website": "https://lsr.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Delhi",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.A. (Hons.) Economics",
+      "B.A. (Hons.) Political Science",
+      "B.Com. (Hons.)",
+      "B.Sc. (Hons.) Mathematics",
+      "M.A. Psychology"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 27.64,
+    "median_salary_lpa": 0.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "McKinsey & Company",
+      "Boston Consulting Group",
+      "Deloitte",
+      "Goldman Sachs",
+      "Amazon"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 27.64% placed students at median 9.5 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like McKinsey & Company, Boston Consulting Group, Deloitte",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Sciences Po",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "University of Melbourne",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "King's College London",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    }
+  ],
+  "quality_warnings": []
+}

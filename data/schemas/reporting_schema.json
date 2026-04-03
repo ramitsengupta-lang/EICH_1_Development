@@ -1,0 +1,177 @@
+{
+  "type": "object",
+  "properties": {
+
+    "header": {
+      "type": "object",
+      "properties": {
+        "institution_name": { "type": ["string", "null"] },
+        "city": { "type": ["string", "null"] },
+        "state": { "type": ["string", "null"] },
+        "country": { "type": ["string", "null"] },
+        "report_date": { "type": ["string", "null"] },
+        "data_sources": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+
+    "governing_body": {
+      "type": "object",
+      "properties": {
+
+        "entity_name": { "type": ["string", "null"] },
+        "entity_type": { "type": ["string", "null"] },
+        "year_established": { "type": ["integer", "null"] },
+        "registered_address": { "type": ["string", "null"] },
+
+        "institutions_operated": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+
+        "key_trustees": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": ["string", "null"] },
+              "role": { "type": ["string", "null"] }
+            }
+          }
+        }
+
+      }
+    },
+
+    "eich_score_summary": {
+      "type": "object",
+      "properties": {
+
+        "eich_score": { "type": ["number", "null"] },
+        "financial_strength_score": { "type": ["number", "null"] },
+        "outcome_strength_score": { "type": ["number", "null"] },
+        "gatekeeper_status": { "type": ["string", "null"] },
+
+        "score_multipliers": {
+          "type": "object",
+          "properties": {
+            "accreditation_multiplier": { "type": ["number", "null"] },
+            "institution_vintage_multiplier": { "type": ["number", "null"] },
+            "city_tier_multiplier": { "type": ["number", "null"] }
+          }
+        },
+
+        "score_explanation": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+
+      }
+    },
+
+    "key_managerial_persons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": ["string", "null"] },
+          "designation": { "type": ["string", "null"] },
+          "experience": { "type": ["string", "null"] },
+          "email": { "type": ["string", "null"] }
+        }
+      }
+    },
+
+    "associated_entities": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "relationship_map": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": ["string", "null"] },
+          "relationship": { "type": ["string", "null"] },
+          "target": { "type": ["string", "null"] }
+        }
+      }
+    },
+
+    "institution_profile": {
+      "type": "object",
+      "properties": {
+
+        "institution_name": { "type": ["string", "null"] },
+        "city": { "type": ["string", "null"] },
+        "state": { "type": ["string", "null"] },
+        "country": { "type": ["string", "null"] },
+
+        "year_of_establishment": { "type": ["integer", "null"] },
+        "regulatory_body": { "type": ["string", "null"] },
+        "naac_grade": { "type": ["string", "null"] },
+
+        "sanctioned_intake_total": { "type": ["integer", "null"] },
+        "total_students": { "type": ["integer", "null"] },
+
+        "campus_locations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+
+        "main_programs": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+
+      }
+    },
+
+    "outcome_strength": {
+      "type": "object",
+      "properties": {
+
+        "placement_rate_percent": { "type": ["number", "null"] },
+        "median_salary_lpa": { "type": ["number", "null"] },
+        "higher_studies_percent": { "type": ["number", "null"] },
+
+        "top_recruiters": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+
+      }
+    },
+
+    "banking_opportunity_indicators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+
+          "opportunity_area": {
+            "type": ["string", "null"]
+          },
+
+          "institution_signal": {
+            "type": ["string", "null"]
+          },
+
+          "potential_engagement_area": {
+            "type": ["string", "null"]
+          }
+
+        }
+      }
+    },
+
+    "institution_network": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+
+  }
+}

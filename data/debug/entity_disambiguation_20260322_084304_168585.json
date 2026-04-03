@@ -1,0 +1,16 @@
+{
+  "official_name": "St. Francis College for Women",
+  "website": "https://sfc.ac.in/",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "country": "India",
+  "affiliating_university": "Osmania University",
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "sfc.ac.in (official website)",
+    "Osmania University affiliation",
+    "UGC Autonomous status",
+    "NAAC 'A' Grade accreditation"
+  ]
+}

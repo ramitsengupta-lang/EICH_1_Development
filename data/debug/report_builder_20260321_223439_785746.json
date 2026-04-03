@@ -1,0 +1,227 @@
+{
+  "header": {
+    "institution_name": "Osmania University",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "report_date": "21-Mar-2026 22:34"
+  },
+  "governing_body": {
+    "entity_name": "Executive Council, Osmania University",
+    "entity_type": "University Statutory Body",
+    "year_established": 1918,
+    "registered_address": "Osmania University Main Rd, Amberpet, Hyderabad, Telangana 500007, India",
+    "institutions_operated": [
+      "University College of Arts & Social Sciences",
+      "University College of Science",
+      "University College of Engineering",
+      "University College of Law",
+      "Nizam College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 68.35,
+    "financial_strength_score": 75,
+    "outcome_strength_score": 48.56,
+    "gatekeeper_status": "A",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.03,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 75,
+    "outcome_strength_score": 48.56,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Prof. D. Ravinder",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "30+ years",
+      "email": "vc@osmania.ac.in"
+    },
+    {
+      "name": "Prof. P. Laxminarayana",
+      "designation": "Registrar",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "28+ years",
+      "email": "registrar@osmania.ac.in"
+    },
+    {
+      "name": "Prof. G. Anitha",
+      "designation": "OSD to VC",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "25+ years",
+      "email": "osdvc@osmania.ac.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University College of Arts & Social Sciences, Osmania University",
+      "type": "Constituent College",
+      "relationship": "Both Shared Governance and KMP",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "evidence": {
+        "governing_body_match": "Osmania University Executive Council, Osmania University Academic Council",
+        "kmp_matches": [
+          "Prof. D. Ravinder",
+          "Prof. P. Laxminarayana"
+        ],
+        "source": "https://www.osmania.ac.in/colleges/arts.php, https://www.osmania.ac.in/vc.php, https://www.osmania.ac.in/registrar.php"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "University College of Engineering, Osmania University",
+      "type": "Constituent College",
+      "relationship": "Both Shared Governance and KMP",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "evidence": {
+        "governing_body_match": "Osmania University Executive Council, Osmania University Academic Council",
+        "kmp_matches": [
+          "Prof. D. Ravinder",
+          "Prof. P. Laxminarayana"
+        ],
+        "source": "https://www.osmania.ac.in/colleges/engineering.php, https://www.osmania.ac.in/vc.php, https://www.osmania.ac.in/registrar.php"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "University College of Science, Osmania University",
+      "type": "Constituent College",
+      "relationship": "Both Shared Governance and KMP",
+      "confidence": 1.0,
+      "confidence_tier": "high",
+      "evidence": {
+        "governing_body_match": "Osmania University Executive Council, Osmania University Academic Council",
+        "kmp_matches": [
+          "Prof. D. Ravinder",
+          "Prof. P. Laxminarayana"
+        ],
+        "source": "https://www.osmania.ac.in/colleges/science.php, https://www.osmania.ac.in/vc.php, https://www.osmania.ac.in/registrar.php"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Osmania University",
+      "relationship": "accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Osmania University",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Osmania University",
+      "relationship": "member of",
+      "target": "Association of Indian Universities (AIU)"
+    },
+    {
+      "source": "Osmania University",
+      "relationship": "participates in",
+      "target": "National Institutional Ranking Framework (NIRF)"
+    },
+    {
+      "source": "Osmania University",
+      "relationship": "approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Osmania University",
+    "website": "https://www.osmania.ac.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "UGC",
+    "naac_grade": "A+",
+    "affiliating_university": null,
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Bachelor of Technology (B.Tech)",
+      "Bachelor of Science (B.Sc)",
+      "Master of Business Administration (MBA)",
+      "Bachelor of Commerce (B.Com)",
+      "Doctor of Philosophy (Ph.D.)"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 14.26,
+    "median_salary_lpa": 4.15,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Amazon",
+      "Capgemini",
+      "Cognizant",
+      "Deloitte",
+      "HCL"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 14.26% placed students at median 414739.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for unknown students in professional programs",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Amazon, Capgemini, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Missouri, Columbia",
+      "type": "Academic Institution",
+      "relationship": "MoU for student and faculty exchange, joint research, and collaborative programs"
+    },
+    {
+      "name": "University of Hyderabad",
+      "type": "Academic Institution",
+      "relationship": "MoU for joint research and academic activities"
+    },
+    {
+      "name": "University of Technology Sydney",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic and research collaboration"
+    },
+    {
+      "name": "University of Malaya",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic and research collaboration"
+    }
+  ],
+  "quality_warnings": []
+}

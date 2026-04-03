@@ -1,0 +1,94 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Madurai Province of the Society of Jesus",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu, India"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 55.76,
+    "median_salary_overall": 375529.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Accenture"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order / Educational Society",
+      "relationship": "Governing Body / Management"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School / Institute",
+      "relationship": "Sister Institution / Co-located Institute"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "was founded by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is recognized by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "operates with autonomous status granted by",
+      "target": "UGC"
+    }
+  ],
+  "institution_network": {}
+}

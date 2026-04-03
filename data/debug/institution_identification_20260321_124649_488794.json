@@ -1,0 +1,14 @@
+{
+  "official_name": "Loyola College",
+  "website": "https://www.loyolacollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "confidence_score": 1.0,
+  "verification_status": "Autonomous, UGC College of Excellence, NAAC A++ Grade (4th Cycle)",
+  "verification_sources": [
+    "https://www.loyolacollege.edu.in/",
+    "https://www.ugc.ac.in/"
+  ]
+}

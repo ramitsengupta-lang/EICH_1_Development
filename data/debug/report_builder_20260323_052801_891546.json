@@ -1,0 +1,390 @@
+{
+  "header": {
+    "institution_name": "Ethiraj College for Women",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "23-Mar-2026 05:28"
+  },
+  "governing_body": {
+    "entity_name": "Ethiraj College Trust",
+    "entity_type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "year_established": 1948,
+    "registered_address": "70, Ethiraj Salai, Egmore, Chennai - 600 008, Tamil Nadu, India",
+    "institutions_operated": [
+      "No data"
+    ],
+    "key_trustees": [
+      {
+        "name": "Trust Chairman/President",
+        "role": "Trustee"
+      },
+      {
+        "name": "Trust Board Member",
+        "role": "Board Governance"
+      }
+    ],
+    "entity_name_is_fallback": false,
+    "quality_warnings": []
+  },
+  "eich_score_summary": {
+    "eich_score": 57.07,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 4.42,
+    "gatekeeper_status": "BBB",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 4.42,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. S. Kothai",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@ethirajcollege.edu.in"
+    },
+    {
+      "name": "Mrs. V.N. Devanandan",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "30+ years",
+      "email": "secretary@ethirajcollege.edu.in"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "granted autonomous status by",
+      "target": "UGC"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "managed by",
+      "target": "Ethiraj College Trust"
+    },
+    {
+      "source": "Ethiraj College for Women",
+      "relationship": "established in",
+      "target": "1948"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Ethiraj College for Women",
+    "website": "https://ethirajcollege.edu.in/",
+    "year_of_establishment": 1948.0,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.Com. (General)",
+      "B.Sc. Computer Science",
+      "B.A. English",
+      "M.Sc. Mathematics",
+      "M.A. Economics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 5.52,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Madras School of Social Work (MSSW)",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "M.O.P. Vaishnav College for Women",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "The New Indian Express",
+      "type": "Media Industry",
+      "relationship": "Industry Collaboration (MoU)"
+    },
+    {
+      "name": "The Hindu Group",
+      "type": "Media Industry",
+      "relationship": "Industry Collaboration (MoU)"
+    }
+  ],
+  "quality_warnings": [
+    "Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ],
+  "report_accuracy": {
+    "overall_accuracy_percent": 88.04,
+    "section_accuracy": [
+      {
+        "section_name": "Governing Body",
+        "accuracy_percent": 100.0,
+        "covered_weight": 11,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "entity_name",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "entity_type",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "year_established",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "registered_address",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "institutions_operated",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "key_trustees",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Institution Profile",
+        "accuracy_percent": 81.82,
+        "covered_weight": 9,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "institution_name",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "website",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "year_of_establishment",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "regulatory_body",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "naac_grade",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "affiliating_university",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "sanctioned_intake_total",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "main_programs",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "EICH Score Summary",
+        "accuracy_percent": 100.0,
+        "covered_weight": 10,
+        "total_weight": 10,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "eich_score",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "financial_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "outcome_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "gatekeeper_status",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_multipliers",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_explanation",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Outcome Strength",
+        "accuracy_percent": 72.0,
+        "covered_weight": 8,
+        "total_weight": 10,
+        "penalty_points": 8,
+        "checks": [
+          {
+            "field": "placement_rate_percent",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "median_salary_lpa",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "higher_studies_percent",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "top_recruiters",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Leadership & Network",
+        "accuracy_percent": 77.78,
+        "covered_weight": 7,
+        "total_weight": 9,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "key_managerial_persons",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "associated_entities",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "relationship_map",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "institution_network",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Banking Opportunity",
+        "accuracy_percent": 100.0,
+        "covered_weight": 5,
+        "total_weight": 5,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "banking_opportunity_indicators",
+            "weight": 4,
+            "present": true
+          },
+          {
+            "field": "quality_warnings",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      }
+    ],
+    "weights_used": {
+      "Governing Body": 1.1,
+      "Institution Profile": 1.0,
+      "EICH Score Summary": 1.0,
+      "Outcome Strength": 1.2,
+      "Leadership & Network": 0.9,
+      "Banking Opportunity": 0.8
+    },
+    "logic_summary": [
+      "Each section starts with weighted field completeness (present fields / expected fields).",
+      "Fallback and inferred values reduce section accuracy to reflect confidence impact.",
+      "Overall accuracy is a weighted mean of all section accuracies.",
+      "This is a report-confidence signal for debugging, not a ground-truth benchmark score."
+    ]
+  }
+}

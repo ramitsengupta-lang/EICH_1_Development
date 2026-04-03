@@ -1,0 +1,127 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Arts",
+      "Science",
+      "Commerce",
+      "Management",
+      "Computer Applications"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Loyola College Campus, Nungambakkam, Chennai - 600034, Tamil Nadu, India",
+    "institutions_operated": [
+      {
+        "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+        "type": "Business School"
+      },
+      {
+        "name": "St. Joseph's College, Tiruchirappalli",
+        "type": "Arts & Science College"
+      },
+      {
+        "name": "Xavier School of Management (XLRI), Jamshedpur",
+        "type": "Business School"
+      },
+      {
+        "name": "Loyola Academy, Secunderabad",
+        "type": "Degree & PG College"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 0,
+    "median_salary_overall": 0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": "20+ years in academia and administration",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary and Correspondent of the institution",
+      "experience": "18+ years in academia and administration",
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order / Educational Management Body",
+      "relationship": "Managing Body"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Constituent Institute / Co-located Institute"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council) with A++ Grade"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "offers programs in",
+      "target": "Arts, Science, and Commerce"
+    }
+  ],
+  "institution_network": [],
+  "banking_opportunity_indicators": []
+}

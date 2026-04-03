@@ -1,0 +1,13 @@
+{
+  "official_name": "Loyola College (Autonomous)",
+  "website": "https://www.loyolacollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "confidence_score": 1.0,
+  "verification_status": "UGC Recognized, NAAC A++ Grade, Autonomous",
+  "verification_sources": [
+    "https://www.loyolacollege.edu.in/"
+  ]
+}

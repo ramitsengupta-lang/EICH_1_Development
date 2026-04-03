@@ -1,0 +1,14 @@
+{
+  "official_name": "H.R. College of Commerce and Economics",
+  "website": "https://www.hrcollege.edu/",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "affiliating_university": "University of Mumbai",
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://www.hrcollege.edu/",
+    "https://mu.ac.in/"
+  ]
+}

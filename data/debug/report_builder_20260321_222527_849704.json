@@ -1,0 +1,210 @@
+{
+  "header": {
+    "institution_name": "Stella Maris College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 22:25"
+  },
+  "governing_body": {
+    "entity_name": "Institute of the Franciscan Missionaries of Mary (FMM)",
+    "entity_type": "Religious Congregation",
+    "year_established": 1877,
+    "registered_address": "Via Giusti, 12, 00195 Roma RM, Italy",
+    "institutions_operated": [
+      "Stella Maris College, Chennai",
+      "St. Francis Xavier Girls' High School, Bangalore",
+      "St. Anthony's Girls' High School, Mumbai",
+      "St. Joseph's College for Women, Alappuzha"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 64.36,
+    "financial_strength_score": 61.44,
+    "outcome_strength_score": 56.61,
+    "gatekeeper_status": "BBB",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Financial strength estimated using proxy model"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 61.44,
+    "outcome_strength_score": 56.61,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Sr. Rosy Joseph fmm",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@stellamariscollege.edu.in"
+    },
+    {
+      "name": "Dr. Sr. Susan fmm",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "25+ years",
+      "email": "secretary@stellamariscollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "St. Francis Xavier's College for Women",
+      "type": "College",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Franciscan Missionaries of Mary (FMM)",
+        "kmp_matches": [],
+        "source": "https://stellamariscollege.edu.in/, https://fmmindia.org/, https://sfxcollege.edu.in/"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Stella Maris Matriculation Higher Secondary School",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Franciscan Missionaries of Mary (FMM)",
+        "kmp_matches": [],
+        "source": "https://stellamariscollege.edu.in/, https://fmmindia.org/, https://stellamarismhss.com/"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Stella Maris School, Bangalore",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Franciscan Missionaries of Mary (FMM)",
+        "kmp_matches": [],
+        "source": "https://stellamariscollege.edu.in/, https://fmmindia.org/, https://stellamarisschoolblr.com/"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Stella Maris College",
+      "relationship": "founded by",
+      "target": "Society of the Franciscan Missionaries of Mary (FMM)"
+    },
+    {
+      "source": "Stella Maris College",
+      "relationship": "is a",
+      "target": "Catholic institution"
+    },
+    {
+      "source": "Stella Maris College",
+      "relationship": "is for",
+      "target": "women"
+    },
+    {
+      "source": "Stella Maris College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Stella Maris College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Stella Maris College",
+    "website": "https://stellamariscollege.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "UGC",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 2120.0,
+    "main_programs": [
+      "B.A. English",
+      "B.Sc. Mathematics",
+      "B.Com. General",
+      "M.A. English",
+      "M.Sc. Physics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 27.68,
+    "median_salary_lpa": 3.13,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Tuition fee collection for 5 programs with intake of 2120.0 students",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 27.68% placed students at median 312534.0 LPA",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for 2120.0 students in professional programs",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of St. Thomas, Houston, Texas, USA",
+      "type": "University",
+      "relationship": "Student Exchange Program, Faculty Exchange Program, Collaborative Research, Joint Conferences, Study Abroad Programs"
+    },
+    {
+      "name": "University of Mary, Bismarck, North Dakota, USA",
+      "type": "University",
+      "relationship": "Student Exchange Program, Faculty Exchange Program, Collaborative Research, Joint Conferences, Study Abroad Programs"
+    },
+    {
+      "name": "University of Dayton, Ohio, USA",
+      "type": "University",
+      "relationship": "Student Exchange Program, Faculty Exchange Program, Collaborative Research, Joint Conferences, Study Abroad Programs"
+    }
+  ],
+  "quality_warnings": []
+}

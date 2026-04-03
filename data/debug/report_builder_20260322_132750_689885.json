@@ -1,0 +1,223 @@
+{
+  "header": {
+    "institution_name": "Christ University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "report_date": "22-Mar-2026 13:27"
+  },
+  "governing_body": {
+    "entity_name": "CHRIST EDUCATIONAL SOCIETY",
+    "entity_type": "Society",
+    "year_established": 1969,
+    "registered_address": "Christ University, Hosur Road, Bengaluru - 560029, Karnataka, India",
+    "institutions_operated": [
+      "Christ University",
+      "Christ Junior College",
+      "Christ School"
+    ],
+    "key_trustees": [
+      {
+        "name": "Society President",
+        "role": "Trustee"
+      },
+      {
+        "name": "Society Secretary",
+        "role": "Board Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 72.11,
+    "financial_strength_score": 75,
+    "outcome_strength_score": 62.52,
+    "gatekeeper_status": "A",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.03,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 75,
+    "outcome_strength_score": 62.52,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Most Rev. Dr. Peter Machado",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Head of the University",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. Fr. Joseph C.C.",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": "15+ years",
+      "email": "vc@christuniversity.in"
+    },
+    {
+      "name": "Dr. Fr. Biju K.C.",
+      "designation": "Registrar",
+      "relationship_to_institution": "Chief Administrative Officer",
+      "experience": null,
+      "email": "registrar@christuniversity.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Dharmaram Vidya Kshetram",
+      "type": "Pontifical Athenaeum",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Christ University history page states Christ College (predecessor to Christ University) was an offshoot of Dharmaram College, established by CMI. DVK is run by CMI."
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Christ Junior College",
+      "type": "Junior College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Christ Junior College website states it is a unit of Christ University Trust, managed by CMI Fathers."
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Christ School ICSE",
+      "type": "School",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Christ School ICSE website states it is a unit of Christ University Trust, managed by CMI Fathers."
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Christ University",
+      "relationship": "is a",
+      "target": "Deemed to be University"
+    },
+    {
+      "source": "Christ University",
+      "relationship": "is accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Christ University",
+      "relationship": "holds NAAC accreditation grade",
+      "target": "A+"
+    },
+    {
+      "source": "Christ University",
+      "relationship": "is managed by",
+      "target": "Carmelites of Mary Immaculate (CMI)"
+    },
+    {
+      "source": "Christ University",
+      "relationship": "was declared a Deemed to be University by",
+      "target": "Ministry of Human Resource Development, Government of India"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Christ University",
+    "website": "https://www.christuniversity.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A+",
+    "affiliating_university": "UGC (Deemed University)",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Master of Business Administration (MBA)",
+      "Bachelor of Technology (B.Tech)",
+      "Bachelor of Laws (LLB)",
+      "Bachelor of Commerce (B.Com)",
+      "Master of Arts (MA)"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 78.15,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "PwC",
+      "Amazon"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for unknown students in professional programs",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Campus expansion loans for 3 operated institutions",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Deloitte, EY, KPMG",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Western Michigan University, USA",
+      "type": "University",
+      "relationship": "Academic collaboration, student exchange, faculty exchange, research collaboration"
+    },
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS), Germany",
+      "type": "University",
+      "relationship": "Academic collaboration, student exchange, faculty exchange, research collaboration"
+    },
+    {
+      "name": "Lille Catholic University, France",
+      "type": "University",
+      "relationship": "Academic collaboration, student exchange, faculty exchange, research collaboration"
+    },
+    {
+      "name": "University of Massachusetts Lowell, USA",
+      "type": "University",
+      "relationship": "Academic collaboration, student exchange, faculty exchange, research collaboration"
+    }
+  ],
+  "quality_warnings": [
+    "âš ï¸  Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ]
+}

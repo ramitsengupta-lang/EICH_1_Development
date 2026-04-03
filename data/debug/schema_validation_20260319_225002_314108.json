@@ -1,0 +1,102 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 2840.0
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Private",
+    "location": "Chennai, Tamil Nadu, India"
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 55.84,
+    "median_salary_overall": 381785.0,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "HCL",
+      "Deloitte",
+      "Amazon",
+      "Accenture"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of Jesuit Community"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Administrative Head"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulley, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and Administrative Head"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Bursar",
+      "relationship_to_institution": "Financial Administrator"
+    },
+    {
+      "name": "Dr. S. Vincent",
+      "designation": "Vice Principal (Shift I)",
+      "relationship_to_institution": "Academic Administrator"
+    },
+    {
+      "name": "Dr. M. A. Britto",
+      "designation": "Vice Principal (Shift II)",
+      "relationship_to_institution": "Academic Administrator"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "recognized_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted_autonomous_status_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted_autonomous_status_by",
+      "target": "University of Madras"
+    }
+  ],
+  "institution_network": {}
+}

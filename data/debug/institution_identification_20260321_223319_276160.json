@@ -1,0 +1,15 @@
+{
+  "official_name": "Osmania University",
+  "website": "https://www.osmania.ac.in/",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "country": "India",
+  "affiliating_university": "",
+  "confidence_score": 1.0,
+  "verification_status": "Verified",
+  "verification_sources": [
+    "https://www.osmania.ac.in/",
+    "University Grants Commission (UGC) India",
+    "National Assessment and Accreditation Council (NAAC)"
+  ]
+}

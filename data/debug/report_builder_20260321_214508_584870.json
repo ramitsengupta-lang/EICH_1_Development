@@ -1,0 +1,201 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 21:45"
+  },
+  "governing_body": {
+    "entity_name": "Jesuit Chennai Province",
+    "entity_type": "Religious Order",
+    "year_established": 2007,
+    "registered_address": "Loyola Provincialate, No. 25, Sterling Road, Nungambakkam, Chennai - 600 034, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "Loyola Institute of Technology, Chennai",
+      "Loyola College of Education, Chennai",
+      "Loyola Academy, Chennai",
+      "Loyola Higher Secondary School, Kuppayanallur"
+    ],
+    "key_trustees": [
+      {
+        "name": "Provincial Superior",
+        "role": "Governing Authority"
+      },
+      {
+        "name": "Vice Superior (Education)",
+        "role": "Educational Oversight"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 90.98,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 82.82,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Moderate placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 82.82,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Responsible for academic and administrative leadership.",
+      "experience": null,
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Oversees general administration and institutional correspondence.",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and spiritual guide for the institution.",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "LIBA website, Loyola College website"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Education College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College of Education website"
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Chennai"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "website": "https://www.loyolacollege.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "UGC",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 71.37,
+    "median_salary_lpa": 3.57,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "HCLTech"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 71.37% placed students at median 357143.0 LPA",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "International Collaboration (MOU for student/faculty exchange, research, joint programs)"
+    },
+    {
+      "name": "University of Namur",
+      "type": "University",
+      "relationship": "International Collaboration (MOU for student/faculty exchange, research, joint programs)"
+    }
+  ],
+  "quality_warnings": []
+}

@@ -1,0 +1,150 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Com (General, Professional Accounting, Corporate Secretaryship)",
+      "B.Sc. (Computer Science, Visual Communication, Physics, Chemistry, Mathematics, Plant Biology & Biotechnology)",
+      "B.A. (Economics, English, History, Sociology)",
+      "M.Sc. (Data Science, Chemistry, Physics, Mathematics)",
+      "M.A. (Social Work, English, Economics)"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Loyola College, Nungambakkam, Chennai - 600034, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "Loyola Institute of Business Administration (LIBA), Chennai",
+      "Xavier Labour Relations Institute (XLRI), Jamshedpur",
+      "St. Xavier's College, Kolkata",
+      "St. Xavier's College, Mumbai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 77.17,
+    "median_salary_overall": 373544.25,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. L. J. Berchmans, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "20+ years",
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": "25+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder and Sponsoring Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Associated Institute (within campus)"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked by",
+      "target": "NIRF"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "International Academic Collaboration (France)"
+    },
+    {
+      "name": "University of Detroit Mercy",
+      "type": "University",
+      "relationship": "International Academic Collaboration (USA)"
+    },
+    {
+      "name": "Sophia University",
+      "type": "University",
+      "relationship": "International Academic Collaboration (Japan)"
+    },
+    {
+      "name": "TCS",
+      "type": "Industry",
+      "relationship": "Recruitment and Industry Engagement"
+    },
+    {
+      "name": "Wipro",
+      "type": "Industry",
+      "relationship": "Recruitment and Industry Engagement"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    "High potential for education loan disbursement due to significant annual student intake (approx. 2250), strong placement rate (77.17%), and decent median salary (INR 3.73 Lakhs).",
+    "Low credit risk for institutional financing and infrastructure development loans, supported by A++ NAAC grade and established reputation.",
+    "Opportunity for payroll services and salary accounts for a large faculty and staff base.",
+    "Potential for digital payment solutions for student fees, vendor payments, and other institutional transactions."
+  ],
+  "quality_warnings": []
+}

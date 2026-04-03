@@ -1,0 +1,16 @@
+{
+  "official_name": "Ethiraj College for Women",
+  "website": "https://ethirajcollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "year_of_establishment": 1948,
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://ethirajcollege.edu.in/",
+    "https://en.wikipedia.org/wiki/Ethiraj_College_for_Women"
+  ],
+  "disambiguation_candidates": []
+}

@@ -1,0 +1,186 @@
+{
+  "header": {
+    "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "22-Mar-2026 18:25"
+  },
+  "governing_body": {
+    "entity_name": "Board of Management",
+    "entity_type": "Board of Management",
+    "year_established": 1987,
+    "registered_address": "Jeppiaar Nagar, Rajiv Gandhi Salai, Chennai - 600 119, Tamil Nadu, India",
+    "institutions_operated": [
+      "Sathyabama Institute of Science and Technology",
+      "Jeppiaar Engineering College",
+      "St. Joseph's College of Engineering",
+      "Panimalar Engineering College",
+      "Jeppiaar Institute of Technology"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 100,
+    "financial_strength_score": 96.0,
+    "outcome_strength_score": 95.92,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 96.0,
+    "outcome_strength_score": 95.92,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Mariazeena Johnson",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Top Leadership",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. Marie Johnson",
+      "designation": "President",
+      "relationship_to_institution": "Senior Management",
+      "experience": "10+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. T. Sasipraba",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": "10+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is a Deemed to be University recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is accredited with 'A++' Grade by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "ranked 51st in University Category by",
+      "target": "National Institutional Ranking Framework (NIRF) 2023"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "has academic collaboration with",
+      "target": "University of Dayton, USA"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "ranked in 'Band Excellent' by",
+      "target": "Atal Ranking of Institutions on Innovation Achievements (ARIIA) 2021"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+    "website": "https://www.sathyabama.ac.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": null,
+    "sanctioned_intake_total": 7730.0,
+    "main_programs": [
+      "B.E. / B.Tech.",
+      "M.E. / M.Tech.",
+      "M.B.A.",
+      "B.Sc.",
+      "Ph.D."
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 93.2,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Capgemini",
+      "Cognizant",
+      "Infosys"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Tuition fee collection for 5 programs with intake of 7730.0 students",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 93.2% placed students at median 400000.0 LPA",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for 7730.0 students in professional programs",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Capgemini",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Davis",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Student Exchange)"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry Partner",
+      "relationship": "Industry Connect (Placements, Internships, Training)"
+    },
+    {
+      "name": "CSIR-CECRI (Central Electrochemical Research Institute)",
+      "type": "Research Institution",
+      "relationship": "Research Collaboration"
+    },
+    {
+      "name": "University of New South Wales",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Student Exchange)"
+    }
+  ],
+  "quality_warnings": []
+}

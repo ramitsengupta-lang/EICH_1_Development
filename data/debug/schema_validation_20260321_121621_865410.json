@@ -1,0 +1,155 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. English",
+      "B.Sc. Visual Communication",
+      "B.Com. General",
+      "M.A. Economics",
+      "M.Sc. Physics",
+      "M.Com."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Dindigul, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Beschi Illam, 28, Bharathiyar Salai, K. Pudur, Madurai - 625007, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola Institute of Business Administration (LIBA), Chennai",
+      "Loyola Institute of Technology, Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": 1163395000.0,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 61.54,
+    "median_salary_overall": 450000.0,
+    "top_recruiters": [
+      "Infosys",
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "Extensive academic and administrative experience (20+ years)",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "Extensive experience in educational administration (15+ years)",
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": "Extensive experience in institutional leadership and pastoral care (20+ years)",
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliated to"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder / Governing Body"
+    },
+    {
+      "name": "NAAC (National Assessment and Accreditation Council)",
+      "type": "Accreditation Body",
+      "relationship": "Accreditation"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked by",
+      "target": "NIRF (National Institutional Ranking Framework)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "has MoU with",
+      "target": "Capgemini Technology Services India Ltd."
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Capgemini Technology Services India Ltd.",
+      "type": "Industry Partner",
+      "relationship": "MoU for Placements, Internships & Training"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry Partner",
+      "relationship": "MoU for Academic Collaboration, Training & Placements"
+    },
+    {
+      "name": "Infosys Limited",
+      "type": "Industry Partner",
+      "relationship": "MoU for Training, Faculty Development & Placements"
+    },
+    {
+      "name": "Wipro Limited",
+      "type": "Industry Partner",
+      "relationship": "MoU for Talent Transformation & Placements"
+    },
+    {
+      "name": "Cognizant Technology Solutions",
+      "type": "Industry Partner",
+      "relationship": "MoU for Academic Collaboration & Placements"
+    },
+    {
+      "name": "HCL Technologies",
+      "type": "Industry Partner",
+      "relationship": "MoU for Academic Collaboration & Placements"
+    },
+    {
+      "name": "ICICI Bank",
+      "type": "Industry Partner",
+      "relationship": "MoU for Internships and Training"
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

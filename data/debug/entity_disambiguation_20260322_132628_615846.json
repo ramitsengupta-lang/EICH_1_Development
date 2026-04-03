@@ -1,0 +1,15 @@
+{
+  "official_name": "Christ University",
+  "website": "https://www.christuniversity.in/",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "affiliating_university": "University Grants Commission (UGC) - Deemed to be University",
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://www.christuniversity.in/",
+    "https://www.ugc.ac.in/",
+    "https://naac.gov.in/"
+  ]
+}

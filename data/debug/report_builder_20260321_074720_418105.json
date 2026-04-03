@@ -1,0 +1,98 @@
+{
+  "header": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 07:47"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus (Jesuits)",
+    "entity_type": "Private (Religious)",
+    "year_established": null,
+    "registered_address": null,
+    "institutions_operated": [],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 43.43,
+    "financial_strength_score": 36.0,
+    "outcome_strength_score": 40.0,
+    "gatekeeper_status": "B",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.1,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.05
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 36.0,
+    "outcome_strength_score": 40.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder, Sponsoring Body, Owner"
+    },
+    {
+      "name": "Loyola College Society",
+      "type": "Society",
+      "relationship": "Managing Body, Governing Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "autonomous_status_granted_by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "autonomous_status_granted_by",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 0,
+    "median_salary_lpa": 4.5,
+    "higher_studies_percent": 0,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Deloitte",
+      "HDFC Bank"
+    ]
+  },
+  "institution_network": {}
+}

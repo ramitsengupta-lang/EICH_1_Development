@@ -1,0 +1,13 @@
+{
+  "official_name": "St. Xavier's College, Kolkata",
+  "website": "https://www.sxccal.edu/",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "country": "India",
+  "affiliating_university": "University of Calcutta",
+  "confidence_score": 1.0,
+  "verification_status": "Verified",
+  "verification_sources": [
+    "https://www.sxccal.edu/"
+  ]
+}

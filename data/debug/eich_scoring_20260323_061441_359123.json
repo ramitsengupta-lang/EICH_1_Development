@@ -1,0 +1,19 @@
+{
+  "final_score": 79.88,
+  "rating": "AA",
+  "financial_strength_score": 85,
+  "outcome_strength_score": 57.15,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "f303a603-37e2-4500-b4f2-38790ec6201f",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\ethiraj_college_for_women_chennai_20260323_004441_358123.json"
+}

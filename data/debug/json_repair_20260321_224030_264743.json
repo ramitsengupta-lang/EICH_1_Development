@@ -1,0 +1,108 @@
+{
+  "institution_profile": {
+    "institution_name": "Lady Shri Ram College for Women",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "website": "https://lsr.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Delhi",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. (Hons.) Economics",
+      "B.A. (Hons.) Political Science",
+      "B.Com. (Hons.)",
+      "B.Sc. (Hons.) Mathematics",
+      "M.A. Psychology"
+    ]
+  },
+  "governing_body": {
+    "name": "Governing Body of Lady Shri Ram College for Women",
+    "type": "College Governing Body",
+    "location": "New Delhi",
+    "year_established": 1956,
+    "registered_address": "Lady Shri Ram College for Women, Lajpat Nagar - IV, New Delhi - 110024, India",
+    "institutions_operated": null
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 27.64,
+    "median_salary_overall": 9.5,
+    "top_recruiters": [
+      "McKinsey & Company",
+      "Boston Consulting Group",
+      "Deloitte",
+      "Goldman Sachs",
+      "Amazon"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Mr. S. K. Sharma",
+      "designation": "Chairperson",
+      "relationship_to_institution": "Chairperson of the Governing Body",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. Suman Sharma",
+      "designation": "Principal & Member Secretary",
+      "relationship_to_institution": "Principal of the college and Member Secretary of the Governing Body",
+      "experience": "25+ years",
+      "email": "principal@lsr.edu.in"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "affiliated to",
+      "target": "University of Delhi"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "established by",
+      "target": "Sir Shri Ram"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "offers courses in",
+      "target": "Humanities"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "has department",
+      "target": "Department of Commerce"
+    },
+    {
+      "source": "Lady Shri Ram College for Women",
+      "relationship": "has",
+      "target": "LSR Alumni Association"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Sciences Po",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "University of Melbourne",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "King's College London",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. Economics",
+      "B.Sc. Physics",
+      "B.Com.",
+      "B.C.A.",
+      "M.A. English"
+    ]
+  },
+  "governing_body": {
+    "name": "Jesuit Chennai Province",
+    "type": "Religious Society",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1999,
+    "registered_address": "Provincialate, Society of Jesus, 28, Nageswara Road, Nungambakkam, Chennai - 600 034, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "Loyola Institute of Technology, Chennai",
+      "St. Joseph's College of Arts and Science, Cuddalore",
+      "Loyola College of Education, Chennai",
+      "Loyola Academy, Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 59.46,
+    "median_salary_overall": 382342.34,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Accenture"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Administrative Head",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Administrative Head",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulickal, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Administrative Head",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order / Educational Society",
+      "relationship": "Founding and Administering Body"
+    },
+    {
+      "name": "Loyola Alumni Association (LAA)",
+      "type": "Alumni Association",
+      "relationship": "Alumni Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "managed by",
+      "target": "Loyola College Society"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has department",
+      "target": "Department of English"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has department",
+      "target": "Department of Commerce"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Würzburg",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Innsbruck",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

@@ -1,0 +1,98 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Private (Religious Minority)",
+    "location": "India"
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Overall Head"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Key Administrator"
+    },
+    {
+      "name": "Dr. S. Vincent",
+      "designation": "Vice Principal (Shift I)",
+      "relationship_to_institution": "Academic Administrator"
+    },
+    {
+      "name": "Dr. A. Lourdunathan",
+      "designation": "Vice Principal (Shift II)",
+      "relationship_to_institution": "Academic Administrator"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Bursar",
+      "relationship_to_institution": "Financial Administrator"
+    },
+    {
+      "name": "Dr. M. A. Britto",
+      "designation": "Controller of Examinations",
+      "relationship_to_institution": "Examination Administrator"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder, Sponsoring Body"
+    },
+    {
+      "name": "Loyola College Society",
+      "type": "Society",
+      "relationship": "Managing Body, Governing Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated_to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has_autonomous_status_granted_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "ranked_by",
+      "target": "NIRF"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "ranked_by",
+      "target": "India Today"
+    }
+  ]
+}

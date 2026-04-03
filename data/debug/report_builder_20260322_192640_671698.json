@@ -1,0 +1,211 @@
+{
+  "header": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "22-Mar-2026 19:26"
+  },
+  "governing_body": {
+    "entity_name": "Board of Management",
+    "entity_type": "Board of Management",
+    "year_established": 1985,
+    "registered_address": "SRM Nagar, Kattankulathur – 603 203, Chengalpattu District, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, AP",
+      "SRM University, Sikkim",
+      "SRM Dental College, Ramapuram",
+      "SRM Arts and Science College, Kattankulathur"
+    ],
+    "key_trustees": [
+      {
+        "name": "Institutional Board",
+        "role": "Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 93.94,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 89.66,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 89.66,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor, Chairman (Board of Management)",
+      "relationship_to_institution": "Founder, Head of the Governing Body",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. S. Ponnusamy",
+      "designation": "Registrar, Secretary (Board of Management)",
+      "relationship_to_institution": "Key administrative officer, Secretary to the Governing Body",
+      "experience": "30+ years",
+      "email": "registrar@srmist.edu.in"
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice Chancellor, President",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM Arts and Science College",
+      "type": "College",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Dr. T. R. Paarivendhar"
+        ],
+        "source": "Official websites' management pages"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "SRM Public School",
+      "type": "School",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Dr. T. R. Paarivendhar"
+        ],
+        "source": "Official websites' management pages"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is part of",
+      "target": "SRM Group"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "participates in",
+      "target": "National Institutional Ranking Framework (NIRF)"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has academic collaboration with",
+      "target": "Massachusetts Institute of Technology (MIT)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "website": "https://www.srmist.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": null,
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Engineering and Technology",
+      "Medicine and Health Sciences",
+      "Management",
+      "Science and Humanities",
+      "Law"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 82.77,
+    "median_salary_lpa": 5.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCLTech"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Salary payments for 82.77% placed students at median 500000.0 LPA",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for unknown students in professional programs",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Academic Institution",
+      "relationship": "MoU for MIT-BLOSSOMS program"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "MoU for Berkeley Global Access Program"
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "type": "Academic Institution",
+      "relationship": "MoU for Dual Degree Program"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry/Corporate",
+      "relationship": "MoU for faculty development, student internships, and joint research"
+    }
+  ],
+  "quality_warnings": []
+}

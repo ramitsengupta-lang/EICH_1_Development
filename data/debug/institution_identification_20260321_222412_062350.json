@@ -1,0 +1,13 @@
+{
+  "official_name": "Stella Maris College",
+  "website": "https://stellamariscollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "confidence_score": 1.0,
+  "verification_status": "Verified",
+  "verification_sources": [
+    "https://stellamariscollege.edu.in/"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bangalore",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "St. Xavier's College, Mumbai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 66.89,
+    "median_salary_overall": 379307.0,
+    "top_recruiters": [
+      "Tata Consultancy Services",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola College of Education",
+      "type": "College of Education",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Loyola College & Loyola College of Education official websites"
+      }
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Loyola College & LIBA official websites"
+      }
+    },
+    {
+      "name": "Loyola School, Chennai",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Loyola College & Loyola School official websites"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "granted autonomy by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "granted autonomy by",
+      "target": "University of Madras"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Madras School of Economics",
+      "type": "Academic Institution",
+      "relationship": "Academic Collaboration (MOU)"
+    },
+    {
+      "name": "National Institute of Ocean Technology (NIOT)",
+      "type": "Research Institution",
+      "relationship": "Academic Collaboration (MOU)"
+    },
+    {
+      "name": "Central Institute of Brackishwater Aquaculture (CIBA)",
+      "type": "Research Institution",
+      "relationship": "Academic Collaboration (MOU)"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

@@ -1,0 +1,151 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 3010.0,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. Economics",
+      "M.Sc. Physics",
+      "M.C.A."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "Xavier School of Management (XLRI), Jamshedpur",
+      "Loyola School, Jamshedpur",
+      "Georgetown University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 78.05,
+    "median_salary_overall": 415957.44,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal & Secretary",
+      "relationship_to_institution": "Principal and Secretary of the institution",
+      "experience": null,
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. C. Joe Arun, S.J.",
+      "designation": "Provincial, Chennai Province & Chairman",
+      "relationship_to_institution": "Chairman of the Governing Body",
+      "experience": "20+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order / Governing Body",
+      "relationship": "Founder, Administrator, Governing Body"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University / Affiliating Body",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "University Grants Commission",
+      "type": "Regulatory Body / Funding Body",
+      "relationship": "Regulatory Authority, Funding Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Bordeaux",
+      "type": "University (International)",
+      "relationship": "Student Exchange, Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University (International)",
+      "relationship": "Student Exchange, Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "University of Wuppertal",
+      "type": "University (International)",
+      "relationship": "Student Exchange, Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "University of Regensburg",
+      "type": "University (International)",
+      "relationship": "Student Exchange, Faculty Exchange, Research Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Management of student tuition, examination, and other miscellaneous fee collections for a large autonomous college.",
+      "potential_value": "Significant, given the substantial student enrollment typical of a leading autonomous institution."
+    },
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Processing and disbursement of salaries for a large number of faculty, administrative staff, and other employees.",
+      "potential_value": "High, due to the extensive workforce required to operate a major educational institution."
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Potential for loans or credit facilities for campus development, building construction, technology upgrades, and equipment purchases.",
+      "potential_value": "Substantial, as an A++ graded autonomous college would continuously invest in modern infrastructure and facilities."
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Partnerships for providing educational loans to students for tuition, accommodation, and other academic expenses.",
+      "potential_value": "High, catering to a large student body seeking financial assistance for higher education."
+    }
+  ],
+  "quality_warnings": []
+}

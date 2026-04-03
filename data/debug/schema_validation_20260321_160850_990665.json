@@ -1,0 +1,118 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. English Literature",
+      "M.Sc. Data Science",
+      "M.A. Social Work"
+    ]
+  },
+  "governing_body": {
+    "name": "Jesuit Province of Madurai",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu, India",
+    "year_established": 1952,
+    "registered_address": "Provincial's Office, Beschi Illam, 28, Bharathiyar Street, K. Pudur, Madurai - 625 007, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 64.84,
+    "median_salary_overall": 383320.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": "15+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary and Correspondent of the institution",
+      "experience": "15+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": "15+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating Body"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding Body / Management"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Constituent Institute / Co-located Institute"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated_with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded_by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited_by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "recognized_by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "located_in",
+      "target": "Chennai"
+    }
+  ],
+  "institution_network": [],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

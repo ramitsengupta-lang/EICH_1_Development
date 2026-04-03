@@ -1,0 +1,100 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null
+  },
+  "governing_body": {
+    "name": "Jesuit Madurai Province",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu, India",
+    "year_established": 1952,
+    "registered_address": "Beschi Illam, 28, Theppakulam, Madurai - 625001, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola College of Education, Chennai",
+      "Loyola Institute of Technology, Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 52.64,
+    "median_salary_overall": 400000.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "HCL",
+      "Cognizant"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Management"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Management"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding and Administering Body"
+    },
+    {
+      "name": "Loyola Alumni Association (LAA)",
+      "type": "Alumni Association",
+      "relationship": "Alumni Network"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Department of Advanced Zoology and Biotechnology",
+      "relationship": "part of",
+      "target": "Loyola College"
+    }
+  ],
+  "institution_network": [],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

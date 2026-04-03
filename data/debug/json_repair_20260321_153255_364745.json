@@ -1,0 +1,138 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. Economics",
+      "M.Sc. Chemistry",
+      "B.C.A."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": null,
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "Georgetown University",
+      "Boston College",
+      "Loyola University Chicago",
+      "Fordham University",
+      "Ateneo de Manila University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": null,
+    "median_salary_overall": 400000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayagam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding and Managing Body"
+    },
+    {
+      "name": "National Assessment and Accreditation Council (NAAC)",
+      "type": "Accreditation Body",
+      "relationship": "Accreditation Provider"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is administered by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "ranked 7th by",
+      "target": "NIRF"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "was granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "University of Rouen",
+      "type": "University",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "University of Caen Normandy",
+      "type": "University",
+      "relationship": "Academic and research collaboration (MoU)"
+    }
+  ]
+}

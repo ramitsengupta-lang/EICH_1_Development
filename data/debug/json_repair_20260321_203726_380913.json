@@ -1,0 +1,133 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 3140,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. English",
+      "B.Sc. Physics",
+      "B.Com.",
+      "M.A. Economics",
+      "M.Sc. Chemistry"
+    ]
+  },
+  "governing_body": {
+    "name": "Loyola College Society",
+    "type": "Registered Society (Jesuit)",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1952,
+    "registered_address": "Beschi Illam, 132, K.K. Nagar, Madurai - 625020, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur",
+      "Loyola Institute of Technology, Chennai",
+      "Loyola College of Education, Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 57.22,
+    "median_salary_overall": 450000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit Community and Governing Body",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Institutional Administrator and Liaison",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. A. Louis Arockiaraj, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Founder and Administrator"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "University Grants Commission (UGC)",
+      "type": "Government Regulatory Body",
+      "relationship": "Granting Autonomous Status and Regulatory Oversight"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was founded by",
+      "target": "Society of Jesus (Jesuits)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Mainz",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Joint Research, Seminars/Conferences"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Joint Research, Seminars/Conferences"
+    },
+    {
+      "name": "University of Siena",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Joint Research, Seminars/Conferences"
+    }
+  ]
+}

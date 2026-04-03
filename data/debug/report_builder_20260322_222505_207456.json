@@ -1,0 +1,448 @@
+{
+  "header": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "22-Mar-2026 22:25"
+  },
+  "governing_body": {
+    "entity_name": "SRM Educational Trust",
+    "entity_type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "year_established": 1985,
+    "registered_address": "SRM Nagar, Kattankulathur - 603203, Chengalpattu District, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, AP - Amaravati",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, Sikkim",
+      "Valliammai Engineering College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Trust Chairman/President",
+        "role": "Trustee"
+      },
+      {
+        "name": "Trust Board Member",
+        "role": "Board Governance"
+      }
+    ],
+    "entity_name_is_fallback": false,
+    "quality_warnings": []
+  },
+  "eich_score_summary": {
+    "eich_score": 88.03,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 76.0,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 76.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Governing Body",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "Pro-Chancellor (Academics)",
+      "relationship_to_institution": "Governing Body",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Academic and Administrative Head",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM Medical College Hospital and Research Centre",
+      "type": "Medical College and Hospital",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "SRM Group official websites, public information"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "SRM University, Delhi-NCR, Sonepat",
+      "type": "University",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "SRM Group official websites, public information"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "SRM Arts and Science College",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "SRM Group official websites, public information"
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is recognized by",
+      "target": "UGC"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is ranked by",
+      "target": "NIRF"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has main campus in",
+      "target": "Chennai"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "was established by",
+      "target": "SRM Group"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "website": "https://www.srmist.edu.in/",
+    "year_of_establishment": 1985.0,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "Deemed University",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Engineering & Technology",
+      "Medical & Health Sciences",
+      "Management",
+      "Science & Humanities",
+      "Law"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 95.0,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "Capgemini"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for unknown students in professional programs",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Campus expansion loans for 5 operated institutions",
+      "potential_value": "Medium"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Cognizant",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Study Abroad, Research)"
+    },
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research, Faculty Exchange)"
+    },
+    {
+      "name": "Harvard Medical School",
+      "type": "Academic Institution",
+      "relationship": "International Collaboration (Research)"
+    }
+  ],
+  "quality_warnings": [
+    "Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ],
+  "report_accuracy": {
+    "overall_accuracy_percent": 91.37,
+    "section_accuracy": [
+      {
+        "section_name": "Governing Body",
+        "accuracy_percent": 100.0,
+        "covered_weight": 11,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "entity_name",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "entity_type",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "year_established",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "registered_address",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "institutions_operated",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "key_trustees",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Institution Profile",
+        "accuracy_percent": 81.82,
+        "covered_weight": 9,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "institution_name",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "website",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "year_of_establishment",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "regulatory_body",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "naac_grade",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "affiliating_university",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "sanctioned_intake_total",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "main_programs",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "EICH Score Summary",
+        "accuracy_percent": 100.0,
+        "covered_weight": 10,
+        "total_weight": 10,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "eich_score",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "financial_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "outcome_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "gatekeeper_status",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_multipliers",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_explanation",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Outcome Strength",
+        "accuracy_percent": 72.0,
+        "covered_weight": 8,
+        "total_weight": 10,
+        "penalty_points": 8,
+        "checks": [
+          {
+            "field": "placement_rate_percent",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "median_salary_lpa",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "higher_studies_percent",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "top_recruiters",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Leadership & Network",
+        "accuracy_percent": 100.0,
+        "covered_weight": 9,
+        "total_weight": 9,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "key_managerial_persons",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "associated_entities",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "relationship_map",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "institution_network",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Banking Opportunity",
+        "accuracy_percent": 100.0,
+        "covered_weight": 5,
+        "total_weight": 5,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "banking_opportunity_indicators",
+            "weight": 4,
+            "present": true
+          },
+          {
+            "field": "quality_warnings",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      }
+    ],
+    "weights_used": {
+      "Governing Body": 1.1,
+      "Institution Profile": 1.0,
+      "EICH Score Summary": 1.0,
+      "Outcome Strength": 1.2,
+      "Leadership & Network": 0.9,
+      "Banking Opportunity": 0.8
+    },
+    "logic_summary": [
+      "Each section starts with weighted field completeness (present fields / expected fields).",
+      "Fallback and inferred values reduce section accuracy to reflect confidence impact.",
+      "Overall accuracy is a weighted mean of all section accuracies.",
+      "This is a report-confidence signal for debugging, not a ground-truth benchmark score."
+    ]
+  }
+}

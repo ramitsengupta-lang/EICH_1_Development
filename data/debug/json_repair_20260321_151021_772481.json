@@ -1,0 +1,138 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": 4200,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Com.",
+      "B.Sc. Computer Science",
+      "B.A. Economics",
+      "B.Sc. Visual Communication",
+      "M.B.A."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito, 4, 00193 Roma RM, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "Georgetown University",
+      "Pontifical Gregorian University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 52.8,
+    "median_salary_overall": 400000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and spiritual leader",
+      "experience": "25+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Manages the overall administration and communication",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and administrative head of the college",
+      "experience": "20+ years",
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder and Administrator"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Constituent Institute"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was conferred 'College of Excellence' status by",
+      "target": "UGC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was founded and is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry",
+      "relationship": "Industry-Academia Collaboration (MoU)"
+    },
+    {
+      "name": "Infosys",
+      "type": "Industry",
+      "relationship": "Campus Connect Program (MoU)"
+    },
+    {
+      "name": "National Centre for Coastal Research (NCCR)",
+      "type": "Research Institution",
+      "relationship": "Research Collaboration (MoU)"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com. General",
+      "B.A. English Literature",
+      "M.Sc. Physics",
+      "M.S.W. (Master of Social Work)"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, Beschi College, Dindigul Road, K. Pudur, Madurai - 625 007, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "St. Xavier's College, Mumbai",
+      "Loyola Institute of Business Administration (LIBA), Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 56.67,
+    "median_salary_overall": 417647,
+    "top_recruiters": [
+      "Infosys",
+      "Tata Consultancy Services",
+      "Wipro",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of Loyola College (Autonomous)",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of Loyola College (Autonomous)",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Dr. J. Jude Harold",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of Loyola College (Autonomous)",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order",
+      "relationship": "Administers and founded the institution"
+    },
+    {
+      "name": "University of Madras",
+      "type": "Affiliating University",
+      "relationship": "Affiliated to"
+    },
+    {
+      "name": "National Assessment and Accreditation Council (NAAC)",
+      "type": "Accreditation Body",
+      "relationship": "Accredits the institution"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "was founded by",
+      "target": "Society of Jesus (Jesuit Fathers)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "is recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "holds autonomous status granted by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_network": []
+}

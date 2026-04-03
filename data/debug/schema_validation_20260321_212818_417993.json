@@ -1,0 +1,163 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. Economics",
+      "M.Sc. Chemistry",
+      "M.A. English Literature"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "location": "Madurai, Tamil Nadu",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 28, Rajaji Salai, Madurai - 625 009, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "St. Xavier's College, Mumbai",
+      "XLRI - Xavier School of Management, Jamshedpur"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 53.01,
+    "median_salary_overall": 416136.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of Loyola College (Autonomous)",
+      "experience": null,
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent of Loyola College (Autonomous)",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of Loyola College (Autonomous)",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "Loyola College website (management, governing body), LIBA website (about us, governing body)"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Loyola School, Chennai",
+      "type": "School (K-12)",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "Loyola College website (management), Loyola School website (management)"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Joseph's College (Autonomous), Tiruchirappalli",
+      "type": "College (Arts & Science)",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "Loyola College website (management), St. Joseph's College website (about us)"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "autonomous status granted by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College (Autonomous)",
+      "relationship": "founded in",
+      "target": "1925"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student & Faculty Exchange)"
+    },
+    {
+      "name": "University of Geneva",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student & Faculty Exchange)"
+    },
+    {
+      "name": "University of Würzburg",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student & Faculty Exchange)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student & Faculty Exchange)"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

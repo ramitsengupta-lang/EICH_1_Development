@@ -1,0 +1,171 @@
+{
+  "header": {
+    "institution_name": "H.R. College of Commerce and Economics",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "report_date": "21-Mar-2026 22:44"
+  },
+  "governing_body": {
+    "entity_name": "Hyderabad (Sind) National Collegiate Board",
+    "entity_type": "Educational Trust",
+    "year_established": 1921,
+    "registered_address": "K. C. College Building, Vidyasagar Principal K. M. Kundnani Chowk, Churchgate, Mumbai – 400 020",
+    "institutions_operated": [
+      "K.C. College of Arts, Science & Commerce",
+      "H.R. College of Commerce & Economics",
+      "Bombay Teachers' Training College",
+      "Thadomal Shahani Engineering College",
+      "R.D. National College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Trust Chairman/President",
+        "role": "Trustee"
+      },
+      {
+        "name": "Trust Board Member",
+        "role": "Board Governance"
+      }
+    ]
+  },
+  "eich_score_summary": {
+    "eich_score": 81.88,
+    "financial_strength_score": 59.52,
+    "outcome_strength_score": 100.0,
+    "gatekeeper_status": "AA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 59.52,
+    "outcome_strength_score": 100.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Pooja Ramchandani",
+      "designation": "I/C Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. Anil F. Melwani",
+      "designation": "President",
+      "relationship_to_institution": "President of the Hyderabad (Sind) National Collegiate Board (managing body of the college)",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Mr. Anil Harish",
+      "designation": "Hon. Secretary",
+      "relationship_to_institution": "Hon. Secretary of the Hyderabad (Sind) National Collegiate Board (managing body of the college)",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "H.R. College of Commerce and Economics",
+      "relationship": "is an institution of",
+      "target": "Hyderabad (Sind) National Collegiate Board (HSNCB)"
+    },
+    {
+      "source": "H.R. College of Commerce and Economics",
+      "relationship": "is affiliated to",
+      "target": "University of Mumbai"
+    },
+    {
+      "source": "H.R. College of Commerce and Economics",
+      "relationship": "conferred status by",
+      "target": "University Grants Commission (UGC)"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "H.R. College of Commerce and Economics",
+    "website": "https://www.hrcollege.edu/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Mumbai",
+    "sanctioned_intake_total": 1960.0,
+    "main_programs": [
+      "Bachelor of Commerce (B.Com.)",
+      "Bachelor of Management Studies (B.M.S.)",
+      "Bachelor of Accounting and Finance (B.A.F.)",
+      "Master of Commerce (M.Com.)"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": null,
+    "median_salary_lpa": 5.5,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "JP Morgan Chase & Co.",
+      "Goldman Sachs"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Tuition fee collection for 4 programs with intake of 1960.0 students",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Education loans for 1960.0 students in professional programs",
+      "potential_value": "High"
+    },
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Deloitte, EY, KPMG",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Mumbai",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "University",
+      "relationship": "International Collaboration (Study Abroad Program)"
+    },
+    {
+      "name": "London School of Economics and Political Science (LSE)",
+      "type": "University",
+      "relationship": "International Collaboration (Summer School Program)"
+    },
+    {
+      "name": "Harvard University",
+      "type": "University",
+      "relationship": "International Collaboration (Summer School Program)"
+    }
+  ],
+  "quality_warnings": []
+}

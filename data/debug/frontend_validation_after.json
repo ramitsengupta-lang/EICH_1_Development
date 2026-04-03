@@ -1,0 +1,709 @@
+{
+  "summary": {
+    "total_tested": 70,
+    "verified": 60,
+    "institute_not_found": 10
+  },
+  "results": [
+    {
+      "row_number": 2,
+      "institute": "Loyola College",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 3,
+      "institute": "Madras Christian College",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 4,
+      "institute": "Stella Maris College",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 5,
+      "institute": "Presidency College",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 6,
+      "institute": "Women's Christian College",
+      "city": "Chennai",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.72,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 7,
+      "institute": "Ethiraj College for Women",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 8,
+      "institute": "SRM Institute of Science and Technology",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 9,
+      "institute": "Sathyabama Institute of Science and Technology",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 10,
+      "institute": "Anna University",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 11,
+      "institute": "Indian Institute of Technology Madras",
+      "city": "Chennai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Chennai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 12,
+      "institute": "Maharaja's College, Ernakulam",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 0.917,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 13,
+      "institute": "Sacred Heart College, Thevara",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 14,
+      "institute": "St. Teresa's College, Ernakulam",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 15,
+      "institute": "St. Albert's College, Ernakulam",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 16,
+      "institute": "Rajagiri College of Social Sciences",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 17,
+      "institute": "Rajagiri School of Engineering and Technology",
+      "city": "Cochin",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 18,
+      "institute": "Cochin University of Science and Technology",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 19,
+      "institute": "SCMS School of Engineering and Technology",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 20,
+      "institute": "Federal Institute of Science and Technology",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 21,
+      "institute": "Toc H Institute of Science and Technology",
+      "city": "Cochin",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Cochin",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 22,
+      "institute": "St. Joseph's College",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 23,
+      "institute": "Christ University",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 24,
+      "institute": "Mount Carmel College",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 25,
+      "institute": "Jain University",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 26,
+      "institute": "St. Joseph's University",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 27,
+      "institute": "RV College of Engineering",
+      "city": "Bengaluru",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.805,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 28,
+      "institute": "PES University",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 29,
+      "institute": "BMS College of Engineering",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 30,
+      "institute": "M.S. Ramaiah Institute of Technology",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 31,
+      "institute": "Bangalore University",
+      "city": "Bengaluru",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Bengaluru",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 32,
+      "institute": "Sri Venkateswara College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 33,
+      "institute": "Lady Shri Ram College for Women",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 34,
+      "institute": "Hansraj College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 35,
+      "institute": "Jesus and Mary College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 36,
+      "institute": "St. Stephen's College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 37,
+      "institute": "Miranda House",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 38,
+      "institute": "Hindu College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 39,
+      "institute": "Ramjas College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 40,
+      "institute": "Gargi College",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 41,
+      "institute": "Delhi Technological University",
+      "city": "Delhi",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Delhi",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 42,
+      "institute": "St. Xavier's College",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 43,
+      "institute": "H.R. College of Commerce and Economics",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 44,
+      "institute": "Jai Hind College",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 45,
+      "institute": "K.C. College",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 46,
+      "institute": "Mithibai College",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 47,
+      "institute": "NMIMS University",
+      "city": "Mumbai",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.414,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 48,
+      "institute": "University of Mumbai",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 49,
+      "institute": "Indian Institute of Technology Bombay",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 50,
+      "institute": "Dwarkadas J. Sanghvi College of Engineering",
+      "city": "Mumbai",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Mumbai",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 51,
+      "institute": "K.J. Somaiya College of Engineering",
+      "city": "Mumbai",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 52,
+      "institute": "Osmania University",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 53,
+      "institute": "St. Francis College for Women",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 54,
+      "institute": "Nizam College",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 55,
+      "institute": "Loyola Academy Degree and PG College",
+      "city": "Hyderabad",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 56,
+      "institute": "University of Hyderabad",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 57,
+      "institute": "Jawaharlal Nehru Technological University Hyderabad",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 58,
+      "institute": "Chaitanya Bharathi Institute of Technology",
+      "city": "Hyderabad",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 59,
+      "institute": "Vasavi College of Engineering",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 60,
+      "institute": "St. Ann's College for Women",
+      "city": "Hyderabad",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Hyderabad",
+      "confidence": 0.895,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 61,
+      "institute": "Badruka College of Commerce and Arts",
+      "city": "Hyderabad",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 62,
+      "institute": "St. Xavier's College",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 0.937,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 63,
+      "institute": "Scottish Church College",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 64,
+      "institute": "Presidency University",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 65,
+      "institute": "Jadavpur University",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 66,
+      "institute": "University of Calcutta",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 67,
+      "institute": "Lady Brabourne College",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 68,
+      "institute": "Asutosh College",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 69,
+      "institute": "Loreto College",
+      "city": "Kolkata",
+      "reason_code": "verified",
+      "valid": true,
+      "matched_city": "Kolkata",
+      "confidence": 1.0,
+      "user_message": "Institute verified and city matched. Scan is ready."
+    },
+    {
+      "row_number": 70,
+      "institute": "Goenka College of Commerce and Business Administration",
+      "city": "Kolkata",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.0,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    },
+    {
+      "row_number": 71,
+      "institute": "Maulana Azad College",
+      "city": "Kolkata",
+      "reason_code": "institute_not_found",
+      "valid": false,
+      "matched_city": null,
+      "confidence": 0.595,
+      "user_message": "Scan cannot be performed because this institute could not be verified."
+    }
+  ]
+}

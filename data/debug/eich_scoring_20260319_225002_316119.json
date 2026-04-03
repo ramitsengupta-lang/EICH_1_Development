@@ -1,0 +1,17 @@
+{
+  "final_score": 82.52,
+  "rating": "AA",
+  "financial_strength_score": 70.08,
+  "outcome_strength_score": 73.5,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "High student intake indicating strong demand",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.1,
+  "city_multiplier": 1.05,
+  "vintage_multiplier": 1.0
+}

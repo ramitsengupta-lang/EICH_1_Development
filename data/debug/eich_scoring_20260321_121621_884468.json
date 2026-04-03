@@ -1,0 +1,15 @@
+{
+  "final_score": 78.7,
+  "rating": "AA",
+  "financial_strength_score": 70.0,
+  "outcome_strength_score": 76.92,
+  "financial_model_used": "direct",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Moderate placement performance",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0
+}

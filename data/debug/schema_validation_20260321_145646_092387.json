@@ -1,0 +1,156 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. Economics",
+      "B.Sc. Physics",
+      "B.Com",
+      "M.A. English",
+      "M.Sc. Mathematics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus (Jesuits)",
+    "type": "Religious Order",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 22, Nageswara Road, Nungambakkam, Chennai - 600 034, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "St. Xavier's College, Mumbai",
+      "Loyola Institute of Business Administration (LIBA), Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 0.7109,
+    "median_salary_overall": 420000.0,
+    "top_recruiters": [
+      "Accenture",
+      "Capgemini",
+      "Cognizant",
+      "Deloitte",
+      "Ernst & Young"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of Loyola College",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent of Loyola College",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. C. Joe Arun, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of Loyola College",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founder and Manager"
+    },
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has MoU with",
+      "target": "University of Bordeaux"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "ranked by",
+      "target": "NIRF"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Research and Academic Collaboration"
+    },
+    {
+      "name": "Indian Institute of Technology Madras (IITM)",
+      "type": "University/Institute",
+      "relationship": "Academic and Research Collaboration"
+    },
+    {
+      "name": "Vellore Institute of Technology (VIT)",
+      "type": "University/Institute",
+      "relationship": "Academic and Research Collaboration"
+    },
+    {
+      "name": "Madras School of Social Work",
+      "type": "Academic Institution",
+      "relationship": "Academic and Research Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Fee Collection",
+      "description": "Management of student tuition, examination, and other miscellaneous fee collections for a large educational institution.",
+      "potential_value": "High volume of daily/seasonal transactions, potential for digital payment gateway services, payment processing solutions."
+    },
+    {
+      "indicator_type": "Salary Disbursement",
+      "description": "Processing and disbursement of salaries for a significant number of faculty, administrative staff, and other employees.",
+      "potential_value": "Regular, high-value payroll transactions, potential for corporate salary accounts, payroll management services, and employee banking solutions."
+    },
+    {
+      "indicator_type": "Infrastructure Financing",
+      "description": "Funding requirements for campus development, new constructions, renovations, technology upgrades, and other capital expenditures typical for an A++ graded institution.",
+      "potential_value": "Potentially large loan requirements, project finance, working capital loans, and treasury management services."
+    },
+    {
+      "indicator_type": "Student Loans",
+      "description": "Facilitating education loans for students admitted to various undergraduate and postgraduate programs at the college.",
+      "potential_value": "Partnership opportunities for student loan portfolios, potential for a large number of loan applicants due to the institution's reputation and placement rate."
+    }
+  ],
+  "quality_warnings": []
+}

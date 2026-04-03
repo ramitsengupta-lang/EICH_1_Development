@@ -1,0 +1,152 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Jesuit Chennai Province",
+    "type": "Religious Order",
+    "location": "Chennai, India",
+    "year_established": 2007,
+    "registered_address": "Loyola Provincialate, No. 25, Sterling Road, Nungambakkam, Chennai - 600 034, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "Loyola Institute of Technology, Chennai",
+      "Loyola College of Education, Chennai",
+      "Loyola Academy, Chennai",
+      "Loyola Higher Secondary School, Kuppayanallur"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 71.37,
+    "median_salary_overall": 357143,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "HCLTech"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Responsible for academic and administrative leadership.",
+      "experience": null,
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Oversees general administration and institutional correspondence.",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and spiritual guide for the institution.",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [
+          {
+            "name": "Rev. Dr. A. Thomas, S.J.",
+            "role": "Secretary & Correspondent (Loyola College) / Chairman (LIBA)"
+          }
+        ],
+        "source": "LIBA website, Loyola College website"
+      }
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Education College",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [
+          {
+            "name": "Rev. Dr. D. Selvanayakam, S.J.",
+            "role": "Rector"
+          },
+          {
+            "name": "Rev. Dr. A. Thomas, S.J.",
+            "role": "Secretary & Correspondent"
+          }
+        ],
+        "source": "Loyola College of Education website"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Chennai"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "International Collaboration (MOU for student/faculty exchange, research, joint programs)"
+    },
+    {
+      "name": "University of Namur",
+      "type": "University",
+      "relationship": "International Collaboration (MOU for student/faculty exchange, research, joint programs)"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "header": {
+    "institution_name": "Mount Carmel College (Autonomous)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "report_date": "23-Mar-2026 06:41"
+  },
+  "governing_body": {
+    "entity_name": "Sisters of the CSST (Carmelite Sisters of St. Teresa) Congregation",
+    "entity_type": "Religious Order",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "year_established": 1887,
+    "registered_address": "CSST Generalate, St. Teresa's Convent, Chittoor Road, Ernakulam, Kochi - 682018, Kerala, India",
+    "institutions_operated": [
+      "St. Teresa's College, Ernakulam",
+      "Carmel College of Arts, Science and Commerce for Women, Nuvem, Goa",
+      "St. Joseph's College for Women, Alappuzha",
+      "Carmel Convent School, Delhi",
+      "St. Teresa's Institute of Education, Mumbai"
+    ],
+    "key_trustees": [
+      {
+        "name": "Provincial Superior",
+        "role": "Governing Authority"
+      },
+      {
+        "name": "Vice Superior (Education)",
+        "role": "Educational Oversight"
+      }
+    ],
+    "entity_name_is_fallback": false,
+    "quality_warnings": []
+  },
+  "eich_score_summary": {
+    "eich_score": 72.72,
+    "financial_strength_score": 75,
+    "outcome_strength_score": 64.0,
+    "gatekeeper_status": "A",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.03,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 75,
+    "outcome_strength_score": 64.0,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Sr. Rosy Joseph, MCJ",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": null
+    },
+    {
+      "name": "Sr. Dr. Jessy Kurian, MCJ",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Sr. Dr. Sagaya Mary, MCJ",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Mount Carmel College of Teacher Education, Kottayam",
+      "type": "College (Teacher Education)",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Carmelite Sisters of St. Teresa (CSST)",
+        "kmp_matches": [],
+        "source": "Mount Carmel College of Teacher Education, Kottayam website"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Mount Carmel School, Chandigarh",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Carmelite Sisters of St. Teresa (CSST)",
+        "kmp_matches": [],
+        "source": "Mount Carmel School, Chandigarh website"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Mount Carmel School, Delhi",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Congregation of the Carmelite Sisters of St. Teresa (CSST)",
+        "kmp_matches": [],
+        "source": "Mount Carmel School, Delhi website"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Mount Carmel College (Autonomous)",
+      "relationship": "is affiliated with",
+      "target": "Bangalore University"
+    },
+    {
+      "source": "Mount Carmel College (Autonomous)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Mount Carmel College (Autonomous)",
+      "relationship": "was established by",
+      "target": "Sisters of the CSST"
+    },
+    {
+      "source": "Mount Carmel College (Autonomous)",
+      "relationship": "holds status",
+      "target": "Autonomous"
+    },
+    {
+      "source": "Mount Carmel College (Autonomous)",
+      "relationship": "is located in",
+      "target": "Bengaluru"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Mount Carmel College (Autonomous)",
+    "website": "https://mccblr.edu.in/",
+    "year_of_establishment": 1948.0,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A+",
+    "affiliating_university": "Bangalore University",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "Bachelor of Arts (B.A.)",
+      "Bachelor of Science (B.Sc.)",
+      "Bachelor of Commerce (B.Com.)",
+      "Bachelor of Business Administration (BBA)",
+      "Master of Arts (M.A.)"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 80.0,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "PwC",
+      "Infosys"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like Deloitte, EY, KPMG",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Northern Iowa, USA",
+      "type": "University",
+      "relationship": "Academic & Research Collaboration"
+    },
+    {
+      "name": "National Institute of Mental Health and Neuro Sciences (NIMHANS), Bengaluru",
+      "type": "Research Institute",
+      "relationship": "Research & Academic Collaboration"
+    },
+    {
+      "name": "Indian Institute of Science (IISc), Bengaluru",
+      "type": "Research University",
+      "relationship": "Research & Academic Collaboration"
+    },
+    {
+      "name": "Indian Institute of Management (IIM), Bengaluru",
+      "type": "Business School",
+      "relationship": "Research & Academic Collaboration"
+    }
+  ],
+  "quality_warnings": [
+    "Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ],
+  "report_accuracy": {
+    "overall_accuracy_percent": 87.45,
+    "section_accuracy": [
+      {
+        "section_name": "Governing Body",
+        "accuracy_percent": 100.0,
+        "covered_weight": 11,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "entity_name",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "entity_type",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "year_established",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "registered_address",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "institutions_operated",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "key_trustees",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Institution Profile",
+        "accuracy_percent": 81.82,
+        "covered_weight": 9,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "institution_name",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "website",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "year_of_establishment",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "regulatory_body",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "naac_grade",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "affiliating_university",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "sanctioned_intake_total",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "main_programs",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "EICH Score Summary",
+        "accuracy_percent": 76.46,
+        "covered_weight": 10,
+        "total_weight": 10,
+        "penalty_points": 15,
+        "checks": [
+          {
+            "field": "eich_score",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "financial_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "outcome_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "gatekeeper_status",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_multipliers",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_explanation",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Outcome Strength",
+        "accuracy_percent": 72.0,
+        "covered_weight": 8,
+        "total_weight": 10,
+        "penalty_points": 8,
+        "checks": [
+          {
+            "field": "placement_rate_percent",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "median_salary_lpa",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "higher_studies_percent",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "top_recruiters",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Leadership & Network",
+        "accuracy_percent": 100.0,
+        "covered_weight": 9,
+        "total_weight": 9,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "key_managerial_persons",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "associated_entities",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "relationship_map",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "institution_network",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Banking Opportunity",
+        "accuracy_percent": 100.0,
+        "covered_weight": 5,
+        "total_weight": 5,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "banking_opportunity_indicators",
+            "weight": 4,
+            "present": true
+          },
+          {
+            "field": "quality_warnings",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      }
+    ],
+    "weights_used": {
+      "Governing Body": 1.1,
+      "Institution Profile": 1.0,
+      "EICH Score Summary": 1.0,
+      "Outcome Strength": 1.2,
+      "Leadership & Network": 0.9,
+      "Banking Opportunity": 0.8
+    },
+    "logic_summary": [
+      "Each section starts with weighted field completeness (present fields / expected fields).",
+      "Fallback and inferred values reduce section accuracy to reflect confidence impact.",
+      "Overall accuracy is a weighted mean of all section accuracies.",
+      "This is a report-confidence signal for debugging, not a ground-truth benchmark score."
+    ]
+  }
+}

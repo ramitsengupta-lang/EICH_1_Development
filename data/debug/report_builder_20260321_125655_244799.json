@@ -1,0 +1,138 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "21-Mar-2026 12:56"
+  },
+  "governing_body": {
+    "entity_name": "Jesuit Madurai Province",
+    "entity_type": "Religious Order",
+    "year_established": 1952,
+    "registered_address": "Beschi Illam, 28, Theppakulam, Madurai - 625001, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur",
+      "St. Xavier's College, Palayamkottai",
+      "Loyola College of Education, Chennai",
+      "Loyola Institute of Technology, Chennai"
+    ],
+    "key_trustees": []
+  },
+  "eich_score_summary": {
+    "eich_score": 86.12,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 71.58,
+    "gatekeeper_status": "AAA",
+    "outcome_score_source": "reported",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 71.58,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Management"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Management"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Order",
+      "relationship": "Founding and Administering Body"
+    },
+    {
+      "name": "Loyola Alumni Association (LAA)",
+      "type": "Alumni Association",
+      "relationship": "Alumni Network"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Department of Advanced Zoology and Biotechnology",
+      "relationship": "part of",
+      "target": "Loyola College"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "website": "https://www.loyolacollege.edu.in/",
+    "year_of_establishment": "No data",
+    "regulatory_body": "No data",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "No data"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 52.64,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "HCL",
+      "Cognizant"
+    ],
+    "median_salary_inferred": false,
+    "inference_note": null,
+    "outcome_source": "reported"
+  },
+  "banking_opportunity_indicators": [],
+  "institution_network": [],
+  "quality_warnings": []
+}

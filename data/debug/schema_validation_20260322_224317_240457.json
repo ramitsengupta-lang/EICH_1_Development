@@ -1,0 +1,148 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in/",
+    "affiliating_university": null,
+    "year_of_establishment": 1985.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Engineering & Technology",
+      "Medicine & Health Sciences",
+      "Management",
+      "Science & Humanities",
+      "Law"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1985,
+    "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600 033, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, AP",
+      "SRM University, Sikkim",
+      "Valliammai Engineering College"
+    ],
+    "raw_name": "SRM Educational Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 95.0,
+    "median_salary_overall": 500000.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Cognizant",
+      "Infosys",
+      "Capgemini"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Founder Chancellor",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Vice-Chancellor",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    },
+    {
+      "name": "Dr. S. Ponnusamy",
+      "designation": "Registrar",
+      "relationship_to_institution": "Registrar",
+      "experience": "30+ years",
+      "email": "registrar@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM University, Andhra Pradesh",
+      "type": "University",
+      "relationship": "Shared Key Managerial Person",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [
+          "Dr. T. R. Paarivendhar"
+        ],
+        "source": "SRMIST and SRM University, AP official websites"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "located in",
+      "target": "Tamil Nadu"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "established in",
+      "target": "1985"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Dr. T. R. Paarivendhar",
+      "relationship": "is Founder Chancellor of",
+      "target": "SRM Institute of Science and Technology"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Academic Institution",
+      "relationship": "Academic collaboration, research, student programs (e.g., MIT xPRO)"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "Academic collaboration, student exchange, research, global access programs"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry",
+      "relationship": "Placement partner, internship provider, industry-academia collaboration"
+    },
+    {
+      "name": "Siemens",
+      "type": "Industry",
+      "relationship": "Skill development, lab setup, training, industry-academia partnership"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}
